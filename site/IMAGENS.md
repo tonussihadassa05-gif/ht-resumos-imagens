@@ -54,7 +54,8 @@ Aparecem no card e na página de cada serviço.
 
 | Arquivo | O que é |
 |---|---|
-| `assets/favicon.svg` | Ícone da aba do navegador (linha do coração na cor sálvia). Troque pela logo se quiser. |
+| `assets/favicon.png` | Ícone da aba do navegador: o emblema dourado do Meu Instituto. |
+| `assets/logos/` | Logos do Meu Instituto, Clínica do Coração, Sonhar e Biomontes (recortadas das imagens que você mandou). Se tiver os arquivos originais em alta qualidade, substitua mantendo o mesmo nome. |
 | `assets/og/compartilhar.jpg` | Imagem que aparece quando alguém manda o link do site no WhatsApp ou Instagram (1200 × 630 px). |
 
 ## Por onde começar

@@ -7,6 +7,8 @@
 window.SITE = {
   marca: 'Meu Instituto',
   cidade: 'Cruzeiro do Sul · AC',
+  slogan: 'Medicina especializada & saúde integrativa',
+  responsavel: 'Dra. Joseane Tonussi, MD, PhD · CRM 1599 · RQE 681',
   whatsapp: '5568999933487',          // só números, com 55 + DDD
   telefone: '(68) 99993-3487',
   endereco: 'R. Alfredo Téles, 182 · Centro',
@@ -35,22 +37,22 @@ window.SITE = {
 
 /* Seções (clínicas). cores: [clara, forte] */
 window.SECOES = [
-  { id: 'coracao',   nome: 'Clínica do Coração', curto: 'Coração',
+  { id: 'coracao',   nome: 'Clínica do Coração', etiqueta: 'e Longevidade Saudável', curto: 'Coração', logo: 'assets/logos/clinica-do-coracao.png',
     titulo: 'Cada batida, <em>bem</em> acompanhada.',
     texto: 'Exames do coração feitos aqui, com laudo de especialista, para você não precisar sair da cidade.',
-    cores: ['#F3E2DD', '#A4564A'], tom: 'claro' },
-  { id: 'sonhar',    nome: 'Sonhar', etiqueta: 'Clínica do Sono', curto: 'Sonhar',
+    cores: ['#FCE4E2', '#C9302A'], tom: 'claro' },
+  { id: 'sonhar',    nome: 'Sonhar', etiqueta: 'Clínica de Distúrbios do Sono', curto: 'Sonhar', logo: 'assets/logos/sonhar.png',
     titulo: 'Dormir bem <em>é</em> tratamento.',
     texto: 'Ronco, cansaço e insônia têm causa e têm cuidado. A Sonhar investiga e trata o seu sono.',
-    cores: ['#E4E2F2', '#57538C'], tom: 'escuro' },
+    cores: ['#D9EEF4', '#0B7F9C'], tom: 'escuro' },
   { id: 'ultrassom', nome: 'Ultrassonografia', curto: 'Ultrassom',
     titulo: 'Ver por dentro, <em>com</em> delicadeza.',
     texto: 'Exames de imagem sem radiação, com aparelho moderno e explicação clara do que está sendo visto.',
-    cores: ['#DCE9EE', '#3C6B7E'], tom: 'claro' },
-  { id: 'biomontes', nome: 'Biomontes', etiqueta: 'Laboratório', curto: 'Biomontes',
+    cores: ['#E3E6F3', '#4A5A99'], tom: 'claro' },
+  { id: 'biomontes', nome: 'Biomontes', etiqueta: 'Laboratório de Análises Clínicas', curto: 'Biomontes', logo: 'assets/logos/biomontes.png',
     titulo: 'Resultado <em>rápido</em>, coleta tranquila.',
     texto: 'Laboratório de análises clínicas dentro do Instituto: coleta confortável e resultado sem complicação.',
-    cores: ['#E5EEDB', '#5A7B3D'], tom: 'escuro' },
+    cores: ['#ECEDEF', '#A3241F'], tom: 'escuro' },
   { id: 'spa',       nome: 'Spa & Injetáveis', curto: 'Spa',
     titulo: 'Um respiro <em>no meio</em> da semana.',
     texto: 'Relaxamento, cuidado com a pele e terapias injetáveis feitos por profissionais habilitados.',

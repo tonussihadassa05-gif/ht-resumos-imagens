@@ -24,7 +24,8 @@
 
   /* ---------- Conteúdo fixo ---------- */
   $$('.js-wa').forEach(a => a.href = wa(`Olá! Vim pelo site do ${S.marca} e gostaria de agendar um atendimento.`));
-  $('#heroCity').textContent = S.cidade;
+  $('#heroCity').textContent = `${S.slogan} · ${S.cidade}`;
+  $('#fResp').textContent = `Responsável técnica: ${S.responsavel}`;
   $('#heroSub').textContent = S.hero.sub;
   $('#heroTitle').innerHTML = S.hero.linhas.map(l => `<span class="ln"><span class="ln-in">${l}</span></span>`).join('');
   $('#manifesto').innerHTML = S.manifesto.split(' ').map(w => `<span class="w">${esc(w)}</span>`).join(' ');
@@ -48,6 +49,7 @@
       <div class="sec-head">
         <div class="sec-cover">${ph(`assets/secoes/${s.id}.jpg`, 1600, 1200, `Capa ${s.nome}`)}</div>
         <div class="sec-copy">
+          ${s.logo ? `<img class="sec-logo" src="${s.logo}" alt="Logo ${esc(s.nome)}" height="96" loading="lazy">` : ''}
           <p class="eyebrow">${esc(s.etiqueta ? `${s.nome} · ${s.etiqueta}` : s.nome)}</p>
           <h2 class="sec-title">${s.titulo}</h2>
           <p class="lead">${esc(s.texto)}</p>
@@ -404,7 +406,7 @@
     const w = splitWords(t);
     gsap.from(w, { yPercent: 110, duration: 1, ease: 'expo.out', stagger: .06, scrollTrigger: { trigger: t, start: 'top 85%' } });
   });
-  $$('.sec-copy .lead, .sec-copy .eyebrow, .sec-num, .social-head .eyebrow').forEach(el =>
+  $$('.sec-logo, .sec-copy .lead, .sec-copy .eyebrow, .sec-num, .social-head .eyebrow').forEach(el =>
     gsap.from(el, { autoAlpha: 0, y: 24, duration: 1, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 90%' } }));
   $$('.sec-cover').forEach(c => {
     gsap.from(c, { scale: .88, autoAlpha: 0, duration: 1.4, ease: 'expo.out', scrollTrigger: { trigger: c, start: 'top 85%' } });
