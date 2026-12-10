@@ -235,7 +235,7 @@ body.menu-open .burger{background:var(--color-accent)}
 
 /* ---------- 08 números ---------- */
 .numbers{padding:var(--space-xl) var(--pad);max-width:var(--container);margin:0 auto;display:flex;flex-direction:column;gap:36px;align-items:flex-start}
-.numbers-row{display:grid;grid-template-columns:repeat(3,1fr);width:100%;border-top:1px solid var(--line)}
+.numbers-row{display:grid;grid-template-columns:repeat(4,1fr);width:100%;border-top:1px solid var(--line)}
 .num{padding:26px 26px 0 0}
 .num+.num{padding-left:26px;border-left:1px solid var(--line)}
 .num strong{display:block;font-family:var(--font-display);font-weight:500;font-size:clamp(64px,8vw,120px);line-height:1;color:var(--color-primary)}
@@ -317,6 +317,7 @@ body.menu-open .burger{background:var(--color-accent)}
 
 /* ---------- responsivo: recompor, não só empilhar ---------- */
 @media (max-width:1024px){
+  .numbers-row{grid-template-columns:repeat(2,1fr)}
   .hero{grid-template-columns:1fr;grid-template-rows:auto auto auto;padding-top:110px}
   .hero-visual{height:auto;margin:10px 0 34px}
   .hero-note{position:relative;right:auto;bottom:auto;max-width:260px}

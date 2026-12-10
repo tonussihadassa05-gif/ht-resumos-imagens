@@ -24,7 +24,8 @@ window.SITE = {
   numeros: [
     { valor: 7,  sufixo: '',  texto: 'áreas de cuidado no mesmo endereço' },
     { valor: 15, sufixo: '',  texto: 'consultas, exames e tratamentos' },
-    { valor: 1,  sufixo: '',  texto: 'mensagem para agendar tudo' }
+    { valor: 1,  sufixo: '',  texto: 'mensagem para agendar tudo' },
+    { valor: 28, sufixo: '',  texto: 'avaliações 5 estrelas da Dra. Joseane no Doctoralia' }   // atualize quando mudar
   ],
 
   // Convênios aceitos. Deixe a lista vazia para mostrar só "consulte pelo WhatsApp".
@@ -92,6 +93,9 @@ window.ITENS = [
   { id: 'consulta-cardiologica', area: 'consultas', nome: 'Consulta cardiológica', prof: ['joseane'],
     desc: 'Avaliação completa do coração com a cardiologista.',
     destaques: ['Escuta com calma', 'Pedido e leitura de exames', 'Plano de cuidado claro'] },
+  { id: 'teleconsulta', area: 'consultas', nome: 'Teleconsulta', prof: ['joseane'],
+    desc: 'Consulta por vídeo, de onde você estiver.',
+    destaques: ['Sem sair de casa', 'Ideal para retornos e resultados', 'Agendamento pelo WhatsApp'] },
   { id: 'consulta-integrativa', area: 'consultas', nome: 'Consulta integrativa', prof: ['joseane'],
     desc: 'Um olhar para a saúde inteira: corpo, sono, alimentação e rotina.',
     destaques: ['Avaliação completa', 'Plano individual', 'Acompanhamento próximo'] },
