@@ -5,7 +5,7 @@
 :root{
   --main:#4F7A6B;      /* sálvia: cor principal */
   --main-d:#3E6557;
-  --acc:#CD9A32;       /* dourado da logo: destaque */
+  --acc:#C79F62;       /* dourado suave: destaque */
   --bg:#F7F4EC;        /* creme: fundo claro */
   --soft:#DCE7E0;      /* sálvia clarinha */
   --ink:#141A17;       /* quase-preto (o preto da logo) */
@@ -209,7 +209,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .link{text-decoration:none;border-bottom:1px solid rgba(247,244,236,.35);display:inline-block;margin-top:8px}
 .link:hover{border-color:var(--acc)}
 .footer-giant{font-size:clamp(56px,14.2vw,260px);font-weight:800;letter-spacing:-.055em;line-height:.85;margin:90px 0 22px;white-space:nowrap;color:var(--bg)}
-.footer-legal{font-size:12px;opacity:.55}
+.footer-legal{font-size:12px;opacity:.55;line-height:1.8}
 
 /* ---------- Detalhe ---------- */
 .detail{position:fixed;inset:0;z-index:150;color:var(--ink);overflow-y:auto;overscroll-behavior:contain}
@@ -346,12 +346,3 @@ html.lenis,html.lenis body{height:auto}
   .mist{opacity:.35}
   .hero-grid{display:none}
 }
-
-/* ===== logos ===== */
-.logo-img{width:auto;height:38px}
-.loader-emblem{position:absolute;left:50%;top:calc(50% - clamp(110px,14vw,170px));width:clamp(70px,9vw,110px);height:auto;transform:translateX(-50%);opacity:0;animation:fadeup 1s var(--ease) .1s forwards}
-@keyframes fadeup{from{opacity:0;transform:translate(-50%,16px)}to{opacity:1;transform:translate(-50%,0)}}
-.sec-logo{display:block;height:96px;width:auto;max-width:100%;margin-bottom:22px;border-radius:14px;background:#fff;padding:10px 14px;box-shadow:0 10px 30px -18px rgba(20,26,23,.35)}
-.sec[data-sec="coracao"] .sec-logo{padding:0;background:#FF1E1E}
-.footer-logo{display:block;width:min(340px,70vw);height:auto;margin-bottom:60px}
-.footer-legal{line-height:1.8}
