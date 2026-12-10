@@ -273,3 +273,70 @@ body.menu-open .header{z-index:90;background:transparent;box-shadow:none}
 body.menu-open .logo{color:var(--bg)}
 body.menu-open .logo-dot{background:var(--bg);box-shadow:0 0 0 4px rgba(247,244,236,.2)}
 body.menu-open .burger{background:var(--acc)}
+
+/* =========================================================
+   ETAPA 3 · efeitos
+   ========================================================= */
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.lenis.lenis-stopped{overflow:hidden}
+.hero-title .wd{display:inline-block;white-space:nowrap}
+.wm{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}
+.wi{display:inline-block;will-change:transform}
+
+/* ----- efeitos de fundo (pausam fora da tela) ----- */
+.sec-fx *,.hero *,.cta-pulse{animation-play-state:paused}
+.sec-fx.fx-on *,.hero.fx-on *{animation-play-state:running}
+.sec-fx .fx-ecg{position:absolute;left:0;top:18%;width:200%;height:180px;animation:slide 14s linear infinite;opacity:.13}
+.sec-fx .fx-ecg path{fill:none;stroke:var(--c2);stroke-width:2;vector-effect:non-scaling-stroke}
+@keyframes slide{to{transform:translateX(-50%)}}
+.star{position:absolute;width:3px;height:3px;border-radius:50%;background:var(--c1);opacity:.15;animation:twinkle 4s ease-in-out infinite}
+@keyframes twinkle{50%{opacity:.85;transform:scale(1.6)}}
+.fx-wave{position:absolute;left:0;bottom:0;width:200%;height:160px;opacity:.07;animation:slide 24s linear infinite}
+.fx-wave path{fill:var(--c1)}
+.ring{position:absolute;right:8%;top:22%;width:520px;height:520px;margin:-260px -260px 0 0;border:1.5px solid var(--c2);border-radius:50%;opacity:0;animation:ping 6.4s cubic-bezier(.2,.6,.4,1) infinite}
+@keyframes ping{0%{transform:scale(.1);opacity:.35}100%{transform:scale(1.6);opacity:0}}
+.bubble{position:absolute;bottom:-30px;border-radius:50%;border:1.5px solid var(--c1);opacity:.25;animation:bubble 12s linear infinite}
+@keyframes bubble{0%{transform:translateY(0)}100%{transform:translateY(-120vh)}}
+.mist{position:absolute;width:60vw;height:60vw;border-radius:50%;background:radial-gradient(circle,var(--c1),transparent 62%);opacity:.55;animation:drift 22s ease-in-out infinite alternate}
+.mist.m0{left:-20vw;top:-10vw}.mist.m1{right:-25vw;top:20%;animation-duration:28s}.mist.m2{left:30%;bottom:-35vw;animation-duration:34s}
+@keyframes drift{to{transform:translate(8vw,6vw) scale(1.1)}}
+.drop{position:absolute;top:-20px;width:6px;height:9px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:var(--c2);opacity:.18;animation:fall 10s linear infinite}
+@keyframes fall{to{transform:translateY(110vh)}}
+.fx-net{position:absolute;inset:0;width:100%;height:100%;opacity:.25}
+.fx-net line{stroke:var(--c1);stroke-width:.7}
+.fx-net circle{fill:var(--c1);animation:blink 3s ease-in-out infinite}
+@keyframes blink{50%{opacity:.2}}
+
+/* ----- cards ----- */
+.card{will-change:transform}
+.card .card-media .ph{transition:transform .7s var(--ease)}
+.card .card-more{overflow:hidden}
+@media (hover:hover) and (pointer:fine){
+  .card-more{opacity:0;transform:translateY(12px);transition:opacity .4s,transform .5s var(--ease)}
+  .card:hover .card-more,.card:focus-visible .card-more{opacity:1;transform:none}
+  .card:hover .card-media .ph{transform:translateY(-8px) scale(1.06)}
+  .card:hover .halo{transform:scale(1.6);opacity:.7}
+  .card:hover{box-shadow:0 1px 0 var(--line),0 40px 60px -30px color-mix(in srgb,var(--c2) 55%,transparent)}
+}
+
+/* ----- detalhe ----- */
+.detail-burst{position:fixed;border-radius:50%;background:var(--c1);z-index:0;pointer-events:none;visibility:hidden}
+.detail-bg{z-index:0}
+.detail-marquee{z-index:1}
+.detail-marquee span{animation:marq 30s linear infinite}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* ----- cursor (só computador) ----- */
+.has-cursor .cursor{display:block}
+.has-cursor,.has-cursor a,.has-cursor button,.has-cursor .card{cursor:none}
+.cursor-dot,.cursor-ring{position:fixed;left:0;top:0;z-index:300;pointer-events:none;border-radius:50%;opacity:0;transition:opacity .3s}
+.cursor.on .cursor-dot,.cursor.on .cursor-ring{opacity:1}
+.cursor-dot{width:8px;height:8px;margin:-4px 0 0 -4px;background:var(--ink)}
+.cursor-ring{width:40px;height:40px;margin:-20px 0 0 -20px;display:grid;place-items:center}
+.cursor-ring::before{content:"";position:absolute;inset:0;border-radius:50%;border:1.5px solid var(--main);transition:transform .45s var(--ease),background .3s,border-color .3s}
+.cursor-ring b{position:relative;font-size:12px;font-weight:800;color:#fff;opacity:0;transform:scale(.5);transition:opacity .3s,transform .4s var(--ease)}
+.cursor.is-link .cursor-ring::before{transform:scale(1.5);background:rgba(79,122,107,.12)}
+.cursor.is-card .cursor-ring::before{transform:scale(2.1);background:var(--ink);border-color:var(--ink)}
+.cursor.is-card .cursor-ring b{opacity:1;transform:scale(1)}
+.cursor.is-card .cursor-dot{opacity:0}
