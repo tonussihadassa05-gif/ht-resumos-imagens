@@ -43,6 +43,7 @@
   if (!team.length) $('#equipe').hidden = true;
 
   /* ---------- textos fixos ---------- */
+  if (S.doctoralia) $$('.js-doc').forEach(a => { a.href = S.doctoralia; a.hidden = false; });
   $$('.js-wa').forEach(a => a.href = wa(`Olá! Vim pelo site do ${S.marca} e gostaria de agendar.`));
   $('#heroLabel').textContent = S.cidade;
   $('#heroSlogan').textContent = S.slogan;

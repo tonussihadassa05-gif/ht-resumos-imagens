@@ -15,6 +15,7 @@ window.SITE = {
   endereco: 'R. Alfredo Téles, 182 · Centro',
   cep: 'Cruzeiro do Sul · AC · 69980-000',
   mapa: 'https://www.google.com/maps/search/?api=1&query=R.+Alfredo+T%C3%A9les%2C+182+Centro+Cruzeiro+do+Sul+AC',
+  doctoralia: '',                       // ← COLAR o link do perfil no Doctoralia. Vazio = botão não aparece
   instagram: '',                        // ex.: 'meuinstituto' (sem @). Vazio = não aparece
   horario: 'Segunda a sexta · horário a confirmar',   // ← CONFIRMAR
   responsavel: 'Dra. Joseane Tonussi, MD, PhD · CRM 1599 · RQE 681',
@@ -30,6 +31,8 @@ window.SITE = {
   convenios: [],                        // ← PREENCHER  ex.: ['Unimed', 'Geap', 'Cassi']
 
   faq: [                                // ← CONFIRMAR as respostas com a secretária
+    { p: 'Vocês fazem ecocardiograma todos os dias?',
+      r: 'Sim. O ecocardiograma é feito todos os dias no Instituto. Mande uma mensagem e a secretária encontra o melhor horário para você.' },
     { p: 'Preciso de pedido médico para fazer exames?',
       r: 'Para a maioria dos exames, sim. Se você não tiver, pode agendar uma consulta aqui mesmo e sair com o pedido. A secretária te orienta pelo WhatsApp.' },
     { p: 'Consigo fazer consulta e exames no mesmo dia?',
@@ -96,9 +99,9 @@ window.ITENS = [
   { id: 'eletrocardiograma', area: 'coracao', nome: 'Eletrocardiograma',
     desc: 'O registro da atividade elétrica do coração, rápido e sem dor.',
     destaques: ['Exame em poucos minutos', 'Laudo de cardiologista', 'Check-up e risco cirúrgico'] },
-  { id: 'ecocardiograma', area: 'coracao', nome: 'Ecocardiograma',
-    desc: 'O ultrassom do coração: mostra o tamanho, a força e as válvulas.',
-    destaques: ['Sem radiação', 'Sem agulhas', 'Avaliação completa do coração'] },
+  { id: 'ecocardiograma', area: 'coracao', nome: 'Ecocardiograma', viagem: true,
+    desc: 'O ultrassom do coração: mostra o tamanho, a força e as válvulas. Feito todos os dias no Instituto, um dos poucos lugares da cidade que realizam o exame.',
+    destaques: ['Todos os dias', 'Sem radiação e sem agulhas', 'Avaliação completa do coração'] },
   { id: 'teste-ergometrico', area: 'coracao', nome: 'Teste ergométrico',
     desc: 'O teste de esforço: avalia o coração enquanto você caminha na esteira.',
     destaques: ['Acompanhamento médico durante o exame', 'Avalia o coração no esforço', 'Indicado antes de atividade física'] },
