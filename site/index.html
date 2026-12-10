@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meu Instituto · Coração, sono, imagem, laboratório e spa em Cruzeiro do Sul</title>
+<meta name="description" content="Meu Instituto reúne Clínica do Coração, Sonhar (clínica do sono), ultrassonografia, laboratório Biomontes, spa, injetáveis e centro de pesquisa no Centro de Cruzeiro do Sul, AC. Agende pelo WhatsApp.">
+<meta name="theme-color" content="#F7F4EC">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Meu Instituto · Todo o seu cuidado, num só lugar">
+<meta property="og:description" content="Coração, sono, imagem, laboratório, spa e pesquisa no mesmo endereço em Cruzeiro do Sul, AC.">
+<meta property="og:image" content="assets/og/compartilhar.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Fraunces:ital,opsz,wght@1,9..144,300;1,9..144,400;1,9..144,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=3">
+</head>
+<body class="is-loading">
+
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- LOADER -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-brand"><span>Meu Instituto</span></div>
+  <svg class="loader-pulse" viewBox="0 0 300 60" fill="none"><path d="M0 34 H90 l10-22 12 40 12-30 8 12 H170 C200 34 210 18 232 18 S272 44 300 30"/></svg>
+  <div class="loader-count"><span id="loaderNum">0</span></div>
+  <div class="loader-bar"><i id="loaderBar"></i></div>
+  <div class="loader-curtain"></div>
+</div>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <a href="#topo" class="logo" aria-label="Meu Instituto, voltar ao topo">
+    <span class="logo-dot"></span><span class="logo-txt">MEU INSTITUTO</span>
+  </a>
+  <nav class="nav" aria-label="Principal">
+    <a href="#clinicas">Clínicas</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#depoimentos">Depoimentos</a>
+    <a href="#contato">Contato</a>
+  </nav>
+  <a class="btn btn-solid btn-sm js-wa magnetic" href="#" target="_blank" rel="noopener">Agendar no WhatsApp</a>
+  <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span></button>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <nav aria-label="Menu do celular">
+    <a href="#clinicas">Clínicas</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#depoimentos">Depoimentos</a>
+    <a href="#contato">Contato</a>
+    <a class="js-wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+  </nav>
+  <p class="mobile-menu-foot" id="mobileFoot"></p>
+</div>
+
+<main id="conteudo">
+
+<!-- HERO -->
+<section class="hero" id="topo">
+  <div class="hero-bg" aria-hidden="true"><div class="hero-glow"></div><div class="hero-grid"></div></div>
+  <div class="hero-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+  <div class="hero-inner">
+    <p class="eyebrow hero-eyebrow"><span class="dot"></span><span id="heroCity"></span></p>
+    <h1 class="hero-title" id="heroTitle"></h1>
+    <p class="hero-sub" id="heroSub"></p>
+    <div class="hero-ctas">
+      <a class="btn btn-solid js-wa magnetic" href="#" target="_blank" rel="noopener">Agendar agora</a>
+      <a class="btn btn-line magnetic" href="#clinicas">Ver clínicas</a>
+    </div>
+  </div>
+
+  <div class="hero-emblem" aria-hidden="true">
+    <svg viewBox="0 0 400 400" fill="none">
+      <circle class="em-ring r1" cx="200" cy="200" r="190"/>
+      <circle class="em-ring r2" cx="200" cy="200" r="150"/>
+      <circle class="em-core" cx="200" cy="200" r="110"/>
+      <path class="em-line" d="M40 210 H140 l14-44 18 86 18-62 12 20 H250 C280 210 292 176 318 176 S352 222 372 206"/>
+      <circle class="em-spot" cx="318" cy="176" r="7"/>
+    </svg>
+  </div>
+
+  <div class="hero-strip">
+    <div class="stat"><strong data-count="7">7</strong><span>clínicas e serviços</span></div>
+    <div class="stat"><strong data-count="21" id="statItens">21</strong><span>exames e tratamentos</span></div>
+    <div class="stat"><strong data-count="1">1</strong><span>endereço no Centro</span></div>
+  </div>
+</section>
+
+<!-- MANIFESTO -->
+<section class="manifesto" id="sobre">
+  <p class="eyebrow">Por que existimos</p>
+  <p class="manifesto-text" id="manifesto"></p>
+</section>
+
+<!-- VITRINE -->
+<div class="secbar" id="secbar" aria-label="Clínicas">
+  <div class="secbar-track" id="secbarTrack"><span class="secbar-pill" id="secbarPill"></span></div>
+</div>
+<div id="clinicas" class="vitrine"></div>
+
+<!-- PROVA SOCIAL -->
+<section class="social" id="depoimentos">
+  <div class="social-head">
+    <p class="eyebrow">Quem passou por aqui</p>
+    <h2 class="sec-title">Cuidado que <em>se sente</em>.</h2>
+  </div>
+  <div class="carousel" id="carousel" tabindex="0" aria-label="Depoimentos, arraste para os lados">
+    <div class="carousel-track" id="carouselTrack"></div>
+  </div>
+  <div class="numbers">
+    <div><strong data-count="7">7</strong><span>clínicas integradas</span></div>
+    <div><strong data-count="21" class="js-count-itens">21</strong><span>exames e tratamentos</span></div>
+    <div><strong data-count="6">6</strong><span>especialidades de cuidado</span></div>
+    <div><strong data-count="1">1</strong><span>endereço para tudo</span></div>
+  </div>
+</section>
+
+<!-- CHAMADA FINAL -->
+<section class="cta" id="agendar">
+  <svg class="cta-pulse" viewBox="0 0 1200 120" fill="none" aria-hidden="true"><path d="M0 70 H420 l20-48 24 92 24-66 16 22 H700 C780 70 800 30 860 30 S960 100 1200 60"/></svg>
+  <p class="eyebrow">Agende hoje</p>
+  <h2 class="cta-title">Seu cuidado <em>começa</em><br>com uma mensagem.</h2>
+  <a class="btn btn-solid btn-lg js-wa magnetic" href="#" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+</section>
+
+</main>
+
+<!-- RODAPÉ -->
+<footer class="footer" id="contato">
+  <div class="footer-cols">
+    <div><h3>Endereço</h3><p id="fEnd"></p><a id="fMapa" href="#" target="_blank" rel="noopener" class="link">Abrir no mapa →</a></div>
+    <div><h3>Contato</h3><p><a id="fTel" class="link" href="#"></a></p><p id="fHorario"></p></div>
+    <div><h3>Clínicas</h3><ul id="fClinicas"></ul></div>
+    <div id="fRedesBox"><h3>Redes</h3><p id="fRedes"></p></div>
+  </div>
+  <p class="footer-giant" aria-hidden="true">Meu Instituto</p>
+  <p class="footer-legal">© <span id="ano"></span> Meu Instituto · Cruzeiro do Sul, AC</p>
+</footer>
+
+<!-- DETALHE -->
+<div class="detail" id="detail" role="dialog" aria-modal="true" aria-labelledby="detailName" hidden>
+  <div class="detail-bg"></div>
+  <p class="detail-marquee" aria-hidden="true"><span id="detailMarquee"></span></p>
+  <button class="detail-close" id="detailClose" aria-label="Fechar">×</button>
+  <div class="detail-inner">
+    <div class="detail-media" id="detailMedia"></div>
+    <div class="detail-info">
+      <p class="eyebrow" id="detailSec"></p>
+      <h2 class="detail-name" id="detailName"></h2>
+      <p class="detail-desc" id="detailDesc"></p>
+      <ul class="detail-list" id="detailList"></ul>
+      <p class="detail-price" id="detailPrice"></p>
+      <a class="btn btn-solid btn-lg magnetic" id="detailCta" href="#" target="_blank" rel="noopener">Agendar no WhatsApp</a>
+    </div>
+  </div>
+  <div class="detail-nav">
+    <button id="detailPrev" aria-label="Serviço anterior">←</button>
+    <span id="detailCount"></span>
+    <button id="detailNext" aria-label="Próximo serviço">→</button>
+  </div>
+</div>
+
+<div class="cursor" aria-hidden="true"><span class="cursor-dot"></span><span class="cursor-ring"><b>Ver</b></span></div>
+
+<script src="js/data.js?v=2"></script>
+<script src="js/main.js?v=2"></script>
+</body>
+</html>
