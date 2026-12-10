@@ -10,8 +10,7 @@ Nada de logos ou textos dentro das fotos.
 
 | Arquivo | Tamanho | O que mostrar |
 |---|---|---|
-| recepcao.jpg | 1200 × 1500 (vertical) | Recepção do instituto com luz natural |
-| detalhe-cuidado.jpg | 800 × 800 | Mãos, estetoscópio, um gesto de cuidado |
+| **fundo-instituto.jpg** | 2400 × 1500 (horizontal) | **A foto de fundo do topo do site.** O melhor ambiente do Instituto (recepção ou sala), bem iluminado. O lado direito da foto é o que mais aparece. |
 | exame-holter.jpg | 1400 × 1100 | Paciente colocando Holter ou fazendo exame |
 | bem-estar.jpg | 700 × 700 | Spa / sala de bem-estar |
 | sono.jpg | 600 × 600 | Quarto do exame do sono |
@@ -20,7 +19,6 @@ Nada de logos ou textos dentro das fotos.
 | espaco-3.jpg | 800 × 800 | Detalhe: planta, quadro, poltrona |
 | espaco-4.jpg | 1000 × 700 | Sala de exames arrumada |
 | fachada.jpg | 900 × 1100 | Fachada na R. Alfredo Téles |
-| dra-joseane.jpg | 900 × 1200 | Retrato da Dra. Joseane, discreto |
 | area-coracao.jpg | 900 × 1100 | Exame do coração (ECG, eco, teste de esforço) |
 | area-sono.jpg | 900 × 1100 | Exame do sono, EEG, espirometria |
 | area-imagem.jpg | 900 × 1100 | Ultrassom |
@@ -29,11 +27,24 @@ Nada de logos ou textos dentro das fotos.
 | area-bem-estar.jpg | 900 × 1100 | Spa e injetáveis |
 | area-pesquisa.jpg | 900 × 1100 | Pesquisa / estudo clínico |
 
+## Fotos da equipe — pasta `site/assets/equipe/`
+
+Só os profissionais que **fazem** o atendimento (não técnicos nem enfermagem).
+Retrato vertical 900 × 1200, fundo neutro, roupa de trabalho, olhando para a câmera.
+
+| Arquivo | Pessoa |
+|---|---|
+| joseane.jpg | Dra. Joseane Tonussi |
+| mona-lisa.jpg | Mona Lisa (ultrassonografia) |
+
+Para colocar alguém novo: adicione a pessoa em `js/data.js` (lista EQUIPE),
+coloque a foto aqui com o mesmo nome do `id` e marque `prof: ['id']` nos serviços que ela faz.
+
 **Melhor opção:** fotos reais do instituto (celular bom, de dia, sem flash).
 
 ## Se quiser gerar com IA (enquanto não tem as fotos reais)
 
-Use apenas para ambientes e detalhes. **Nunca** para a Dra. Joseane ou para a fachada,
+Use apenas para ambientes e detalhes. **Nunca** para a equipe ou para a fachada,
 porque isso mostraria uma pessoa ou um lugar que não são reais.
 
 Comece todo pedido com:

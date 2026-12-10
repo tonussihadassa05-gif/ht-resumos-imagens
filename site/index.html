@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=23">
+<link rel="stylesheet" href="css/style.css?v=30">
 </head>
 <body class="is-loading">
 
@@ -34,7 +34,7 @@
 <!-- HEADER -->
 <header class="header" id="header">
   <a href="#topo" class="logo" aria-label="Meu Instituto, voltar ao topo">
-    <img src="assets/logos/emblema-verde.png" alt="" width="44" height="42"><span>Meu Instituto</span>
+    <img class="logo-g" src="assets/logos/emblema-verde.png" alt="" width="44" height="42"><img class="logo-d" src="assets/logos/emblema-dourado.png" alt="" width="44" height="42"><span>Meu Instituto</span>
   </a>
   <nav class="nav" aria-label="Principal">
     <a href="#areas">O que você precisa</a>
@@ -61,6 +61,9 @@
 
 <!-- 01 · ABERTURA -->
 <section class="hero" id="topo">
+  <!-- FOTO DE FUNDO: coloque a foto do Instituto em assets/fotos/fundo-instituto.jpg (2400 × 1500, horizontal) -->
+  <figure class="ph hero-bg" data-src="assets/fotos/fundo-instituto.jpg" data-w="2400" data-h="1500" data-alt="O Meu Instituto por dentro" data-eager></figure>
+  <div class="hero-shade" aria-hidden="true"></div>
   <div class="hero-copy">
     <p class="label" id="heroLabel"></p>
     <h1 class="hero-title" id="heroTitle">
@@ -70,13 +73,11 @@
     </h1>
     <p class="hero-sub">Coração, sono, ultrassom, laboratório, emagrecimento e bem-estar no mesmo endereço. Você manda uma mensagem e a gente organiza o resto.</p>
     <div class="hero-ctas">
-      <a class="btn btn-solid js-wa magnetic" href="#" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+      <a class="btn btn-gold js-wa magnetic" href="#" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
       <a class="btn btn-text" href="#areas">O que você precisa? <span aria-hidden="true">↓</span></a>
     </div>
   </div>
   <div class="hero-visual">
-    <figure class="ph arch hero-main" data-src="assets/fotos/recepcao.jpg" data-w="1200" data-h="1500" data-alt="Recepção do Meu Instituto com luz natural" data-eager></figure>
-    <figure class="ph hero-detail" data-src="assets/fotos/detalhe-cuidado.jpg" data-w="800" data-h="800" data-alt="Detalhe de cuidado: mãos e estetoscópio" data-eager></figure>
     <p class="hero-note"><span class="label">Sem precisar viajar</span><em>Holter, MAPA e polissonografia</em> aqui em Cruzeiro do Sul.</p>
   </div>
   <div class="hero-foot">
@@ -144,14 +145,19 @@
 
 <!-- 07 · QUEM ESTÁ POR TRÁS -->
 <section class="founder" id="quem">
-  <figure class="ph arch founder-img" data-src="assets/fotos/dra-joseane.jpg" data-w="900" data-h="1200" data-alt="Dra. Joseane Tonussi"></figure>
+  <figure class="ph arch founder-img" data-src="assets/equipe/joseane.jpg" data-w="900" data-h="1200" data-alt="Dra. Joseane Tonussi"></figure>
   <div class="founder-copy">
-    <p class="label">07 · Quem está por trás</p>
+    <p class="label">07 · Quem cuida de você</p>
     <!-- Se a Dra. quiser, troque este texto por uma frase dela, entre aspas. -->
     <p class="founder-quote">Todas as áreas do Instituto trabalham sob a mesma direção médica, para que o cuidado com você siga um só caminho.</p>
     <p class="founder-name">Dra. Joseane Tonussi</p>
     <p class="founder-role">Cardiologista · MD, PhD · CRM 1599 · RQE 681<br>Fundadora e responsável técnica do Meu Instituto</p>
   </div>
+</section>
+
+<section class="team" id="equipe" aria-labelledby="teamTitle">
+  <p class="label" id="teamTitle">A equipe</p>
+  <ul class="team-list" id="teamList"></ul>
 </section>
 
 <!-- 08 · NÚMEROS -->
@@ -204,6 +210,7 @@
       <h2 class="detail-name" id="detailName"></h2>
       <p class="detail-desc" id="detailDesc"></p>
       <ul class="detail-list" id="detailList"></ul>
+      <div class="detail-prof" id="detailProf"></div>
       <p class="detail-brand" id="detailBrand"></p>
       <a class="btn btn-solid btn-lg" id="detailCta" href="#" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
     </div>
@@ -222,7 +229,7 @@
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.30/dist/lenis.min.js" defer></script>
-<script src="js/data.js?v=23" defer></script>
-<script src="js/main.js?v=23" defer></script>
+<script src="js/data.js?v=30" defer></script>
+<script src="js/main.js?v=30" defer></script>
 </body>
 </html>

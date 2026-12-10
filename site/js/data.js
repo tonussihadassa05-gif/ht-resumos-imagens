@@ -22,7 +22,7 @@ window.SITE = {
   // Números do Instituto. Troque pelos números reais (anos, atendimentos, nota no Google).
   numeros: [
     { valor: 7,  sufixo: '',  texto: 'áreas de cuidado no mesmo endereço' },
-    { valor: 15, sufixo: '',  texto: 'exames e tratamentos' },
+    { valor: 15, sufixo: '',  texto: 'consultas, exames e tratamentos' },
     { valor: 1,  sufixo: '',  texto: 'mensagem para agendar tudo' }
   ],
 
@@ -45,8 +45,22 @@ window.SITE = {
   ]
 };
 
+/* Equipe: os profissionais que FAZEM o atendimento (não técnicos nem enfermagem).
+   Para adicionar alguém: copie uma linha, troque os dados e coloque a foto em
+   assets/equipe/<id>.jpg (retrato vertical 900 × 1200).
+   Depois, nos serviços lá embaixo, escreva  prof: ['<id>']  no serviço que a pessoa faz. */
+window.EQUIPE = [
+  { id: 'joseane', nome: 'Dra. Joseane Tonussi', funcao: 'Cardiologista · MD, PhD',
+    registro: 'CRM 1599 · RQE 681' },
+  { id: 'mona-lisa', nome: 'Mona Lisa', funcao: 'Ultrassonografia',      // ← CONFIRMAR nome completo e título
+    registro: '' }                                                       // ← PREENCHER registro (ex.: CRM)
+];
+
 /* Áreas de cuidado. marca = nome da clínica interna (aparece pequeno). */
 window.AREAS = [
+  { id: 'consultas', nome: 'Consultas', marca: '',
+    frase: 'Escuta com calma, cuidado inteiro.',
+    texto: 'Consultas com médicos especialistas, com tempo para ouvir e explicar.' },
   { id: 'coracao', nome: 'Coração', marca: 'Clínica do Coração e Longevidade Saudável',
     frase: 'Cada batida, bem acompanhada.',
     texto: 'Exames do coração com laudo de cardiologista, feitos aqui, sem precisar sair da cidade.' },
@@ -72,6 +86,13 @@ window.AREAS = [
 
 /* Serviços (lista enviada pela equipe). Textos ← CONFIRMAR com a equipe. */
 window.ITENS = [
+  { id: 'consulta-cardiologica', area: 'consultas', nome: 'Consulta cardiológica', prof: ['joseane'],
+    desc: 'Avaliação completa do coração com a cardiologista.',
+    destaques: ['Escuta com calma', 'Pedido e leitura de exames', 'Plano de cuidado claro'] },
+  { id: 'consulta-integrativa', area: 'consultas', nome: 'Consulta integrativa', prof: ['joseane'],
+    desc: 'Um olhar para a saúde inteira: corpo, sono, alimentação e rotina.',
+    destaques: ['Avaliação completa', 'Plano individual', 'Acompanhamento próximo'] },
+
   { id: 'eletrocardiograma', area: 'coracao', nome: 'Eletrocardiograma',
     desc: 'O registro da atividade elétrica do coração, rápido e sem dor.',
     destaques: ['Exame em poucos minutos', 'Laudo de cardiologista', 'Check-up e risco cirúrgico'] },
@@ -98,7 +119,7 @@ window.ITENS = [
     desc: 'O exame do sopro: mede como está funcionando o seu pulmão.',
     destaques: ['Rápido e sem dor', 'Asma, bronquite e falta de ar', 'Check-up do pulmão'] },
 
-  { id: 'ultrassonografia', area: 'imagem', nome: 'Ultrassonografia',
+  { id: 'ultrassonografia', area: 'imagem', nome: 'Ultrassonografia', prof: ['mona-lisa'],
     desc: 'Exames de ultrassom para ver órgãos e estruturas do corpo.',
     destaques: ['Sem radiação', 'Preparo simples', 'Explicação clara'] },
 
@@ -127,3 +148,7 @@ window.ITENS = [
     desc: 'Pesquisas que testam novos tratamentos com segurança e aprovação ética.',
     destaques: ['Aprovação em comitê de ética', 'Acompanhamento médico', 'Você decide se participa'] }
 ];
+
+/* Os números de áreas e serviços se atualizam sozinhos. */
+window.SITE.numeros[0].valor = window.AREAS.length;
+window.SITE.numeros[1].valor = window.ITENS.filter(i => i.area !== 'pesquisa').length;

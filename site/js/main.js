@@ -26,6 +26,21 @@
   };
   const phHTML = (src, w, h, alt) => `<figure class="ph" data-src="${src}" data-w="${w}" data-h="${h}" data-alt="${esc(alt)}"></figure>`;
   const areaImg = (id) => `assets/fotos/area-${id}.jpg`;
+  const EQ = window.EQUIPE || [];
+  const profById = Object.fromEntries(EQ.map(p => [p.id, p]));
+  const profImg = (id) => `assets/equipe/${id}.jpg`;
+  const profLine = (p) => [p.funcao, p.registro].filter(Boolean).join(' · ');
+  const profsOf = (it) => (it.prof || []).map(id => profById[id]).filter(Boolean);
+
+  /* ---------- equipe (todos menos a fundadora, que tem bloco próprio) ---------- */
+  const team = EQ.filter(p => p.id !== 'joseane');
+  $('#teamList').innerHTML = team.map(p => {
+    const faz = ITENS.filter(i => (i.prof || []).includes(p.id)).map(i => i.nome).join(' · ');
+    return `<li class="team-card">${phHTML(profImg(p.id), 900, 1200, p.nome)}
+      <div><strong>${esc(p.nome)}</strong><small>${esc(profLine(p))}</small>${faz ? `<em>${esc(faz)}</em>` : ''}</div></li>`;
+  }).join('');
+  $$('#teamList .ph').forEach(f => f.classList.add('arch'));
+  if (!team.length) $('#equipe').hidden = true;
 
   /* ---------- textos fixos ---------- */
   $$('.js-wa').forEach(a => a.href = wa(`Olá! Vim pelo site do ${S.marca} e gostaria de agendar.`));
@@ -139,7 +154,9 @@
     $('#detailDesc').textContent = it.desc;
     $('#detailList').innerHTML = it.destaques.map(d => `<li>${esc(d)}</li>`).join('');
     $('#detailBrand').textContent = a.marca ? `Atendido pela ${a.marca.split(' · ')[0]}, no Meu Instituto.` : 'No Meu Instituto, no Centro de Cruzeiro do Sul.';
-    $('#detailMedia').innerHTML = phHTML(areaImg(a.id), 900, 1100, `Foto da área ${a.nome}`);
+    const ps = profsOf(it);
+    $('#detailMedia').innerHTML = ps.length ? phHTML(profImg(ps[0].id), 900, 1200, ps[0].nome) : phHTML(areaImg(a.id), 900, 1100, `Foto da área ${a.nome}`);
+    $('#detailProf').innerHTML = ps.map(p => `<div class="prof"><span class="label">Quem atende</span><strong>${esc(p.nome)}</strong><small>${esc(profLine(p))}</small></div>`).join('');
     fillPh($('#detailMedia figure'));
     const cta = $('#detailCta');
     cta.href = wa(`Olá! Vim pelo site do ${S.marca} e gostaria de agendar: ${it.nome}.`);
@@ -295,24 +312,21 @@
   /* entrada da abertura */
   gsap.set('.hero-title .ln-in', { yPercent: 110 });
   gsap.set(['.hero-copy .label', '.hero-sub', '.hero-ctas', '.hero-foot'], { autoAlpha: 0, y: 20 });
-  gsap.set('.hero-main', { clipPath: 'inset(100% 0% 0% 0% round 999px 999px 4px 4px)' });
-  gsap.set('.hero-main .ph-label, .hero-main img', { scale: 1.25 });
-  gsap.set(['.hero-detail', '.hero-note'], { autoAlpha: 0, y: 40 });
+  gsap.set('.hero-bg img', { scale: 1.18 });
+  gsap.set('.hero-note', { autoAlpha: 0, y: 40 });
   gsap.set('.header', { yPercent: -120 });
   window.__intro = () => {
     gsap.timeline({ defaults: { ease: 'expo.out' } })
       .to('.hero-title .ln-in', { yPercent: 0, duration: 1.2, stagger: .1 }, .05)
-      .to('.hero-main', { clipPath: 'inset(0% 0% 0% 0% round 999px 999px 4px 4px)', duration: 1.5, ease: 'expo.inOut' }, 0)
-      .to('.hero-main .ph-label, .hero-main img', { scale: 1, duration: 1.8 }, .2)
+      .to('.hero-bg img', { scale: 1.04, duration: 2.4 }, 0)
       .to('.hero-copy .label', { autoAlpha: 1, y: 0, duration: .8 }, .4)
       .to(['.hero-sub', '.hero-ctas'], { autoAlpha: 1, y: 0, duration: .9, stagger: .08 }, .6)
-      .to('.hero-detail', { autoAlpha: 1, y: 0, duration: 1.1 }, .9)
       .to('.hero-note', { autoAlpha: 1, y: 0, duration: 1 }, 1.05)
       .to('.hero-foot', { autoAlpha: 1, y: 0, duration: .8 }, 1.1)
       .to('.header', { yPercent: 0, duration: .9, clearProps: 'transform' }, 1.1);
   };
   /* parallax leve */
-  gsap.to('.hero-detail', { yPercent: -30, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+  gsap.to('.hero-bg', { yPercent: 18, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
   gsap.to('.hero-note', { yPercent: -60, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
 
   /* títulos revelados por palavra */
