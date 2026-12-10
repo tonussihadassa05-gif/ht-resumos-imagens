@@ -14,11 +14,12 @@ window.SITE = {
   telefone: '(68) 99993-3487',
   endereco: 'R. Alfredo Téles, 182 · Centro',
   cep: 'Cruzeiro do Sul · AC · 69980-000',
-  mapa: 'https://www.google.com/maps/search/?api=1&query=R.+Alfredo+T%C3%A9les%2C+182+Centro+Cruzeiro+do+Sul+AC',
-  doctoralia: '',                       // ← COLAR o link do perfil no Doctoralia. Vazio = botão não aparece
+  mapa: 'https://www.google.com/maps/search/?api=1&query=Meu+Instituto+R.+Alfredo+T%C3%A9les+182+Cruzeiro+do+Sul+AC',
+  // Link do Doctoralia. Por enquanto abre a busca com o nome da Dra.; troque pelo link direto do perfil quando tiver.
+  doctoralia: 'https://www.doctoralia.com.br/pesquisa?q=Joseane%20Tonussi&loc=Cruzeiro%20do%20Sul',
   instagram: '',                        // ex.: 'meuinstituto' (sem @). Vazio = não aparece
-  referencia: '',                       // ← PREENCHER ponto de referência, ex.: 'Perto da praça ...'. Vazio = não aparece
-  horario: 'Segunda a sexta · horário a confirmar',   // ← CONFIRMAR
+  referencia: 'Próximo ao Caldeirão Cores e Tintas',
+  horario: 'Segunda a sexta',           // ← acrescentar as horas, ex.: 'Segunda a sexta · 7h às 18h'
   responsavel: 'Dra. Joseane Tonussi, MD, PhD · CRM 1599 · RQE 681',
 
   // Números do Instituto. Troque pelos números reais (anos, atendimentos, nota no Google).
@@ -31,6 +32,12 @@ window.SITE = {
 
   // Convênios aceitos. Deixe a lista vazia para mostrar só "consulte pelo WhatsApp".
   convenios: [],                        // ← PREENCHER  ex.: ['Unimed', 'Geap', 'Cassi']
+
+  // Avaliações reais de pacientes (copie do Google ou do Doctoralia, com o primeiro nome).
+  // Enquanto a lista estiver vazia, o site mostra a nota do Doctoralia e os botões para avaliar.
+  // Exemplo de formato:  { texto: 'Fui muito bem atendida...', nome: 'Maria S.', fonte: 'Google' },
+  avaliacoes: [],
+  avaliacaoResumo: { nota: '5,0', total: 28, fonte: 'Doctoralia' },   // atualize quando mudar
 
   faq: [                                // ← CONFIRMAR as respostas com a secretária
     { p: 'Vocês fazem ecocardiograma todos os dias?',
@@ -66,6 +73,9 @@ window.AREAS = [
   { id: 'consultas', nome: 'Consultas', marca: '',
     frase: 'Escuta com calma, cuidado inteiro.',
     texto: 'Consultas com médicos especialistas, com tempo para ouvir e explicar.' },
+  { id: 'checkups', nome: 'Check-ups', marca: '',
+    frase: 'Prevenir é o melhor cuidado.',
+    texto: 'Pacotes de exames e consulta organizados para você fazer tudo em poucas vindas.' },
   { id: 'coracao', nome: 'Coração', marca: 'Clínica do Coração e Longevidade Saudável',
     frase: 'Cada batida, bem acompanhada.',
     texto: 'Exames do coração com laudo de cardiologista, feitos aqui, sem precisar sair da cidade.' },
@@ -100,6 +110,13 @@ window.ITENS = [
   { id: 'consulta-integrativa', area: 'consultas', nome: 'Consulta integrativa', prof: ['joseane'],
     desc: 'Um olhar para a saúde inteira: corpo, sono, alimentação e rotina.',
     destaques: ['Avaliação completa', 'Plano individual', 'Acompanhamento próximo'] },
+
+  { id: 'checkup-coracao', area: 'checkups', nome: 'Check-up do coração', prof: ['joseane'], destaque: true,   // ← CONFIRMAR o que entra
+    desc: 'Uma avaliação completa do coração, com a cardiologista, organizada para você vir o menor número de vezes.',
+    destaques: ['Consulta cardiológica', 'Eletrocardiograma e ecocardiograma', 'Teste ergométrico', 'Exames de sangue (colesterol, glicose e outros)', 'Holter ou MAPA, se a médica indicar'] },
+  { id: 'checkup-menopausa', area: 'checkups', nome: 'Check-up da mulher na menopausa', destaque: true,          // ← CONFIRMAR o que entra
+    desc: 'Um olhar completo para a mulher nessa fase: hormônios, coração, peso, sono e bem-estar.',
+    destaques: ['Consulta e plano individual', 'Exames de sangue e hormonais', 'Bioimpedância', 'Ultrassonografia', 'Avaliação do coração e do sono'] },
 
   { id: 'eletrocardiograma', area: 'coracao', nome: 'Eletrocardiograma',
     desc: 'O registro da atividade elétrica do coração, rápido e sem dor.',

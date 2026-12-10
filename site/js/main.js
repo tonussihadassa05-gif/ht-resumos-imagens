@@ -42,6 +42,29 @@
   $$('#teamList .ph').forEach(f => f.classList.add('arch'));
   if (!team.length) $('#equipe').hidden = true;
 
+  /* ---------- check-ups em destaque ---------- */
+  $('#checksGrid').innerHTML = ITENS.filter(i => i.destaque).map((i, n) => `
+    <button class="check ${n % 2 ? 'check-b' : 'check-a'}" type="button" data-id="${i.id}">
+      <span class="check-tag">Check-up</span>
+      <strong>${esc(i.nome.replace(/^Check-up /, ''))}</strong>
+      <span class="check-desc">${esc(i.desc)}</span>
+      <ul>${i.destaques.map(d => `<li>${esc(d)}</li>`).join('')}</ul>
+      <span class="check-more">Ver e agendar <span aria-hidden="true">→</span></span>
+    </button>`).join('');
+
+  /* ---------- avaliações ---------- */
+  const AV = S.avaliacoes || [], AR = S.avaliacaoResumo;
+  if (AR) $('#reviewsScore').innerHTML = `<span class="stars" aria-hidden="true">★★★★★</span> <b>${esc(AR.nota)}</b> · ${esc(AR.total)} avaliações no ${esc(AR.fonte)}`;
+  $('#reviewsTrack').innerHTML = AV.map(a => `<figure class="review"><blockquote>“${esc(a.texto)}”</blockquote><figcaption><b>${esc(a.nome)}</b>${a.fonte ? ` · via ${esc(a.fonte)}` : ''}</figcaption></figure>`).join('');
+  if (!AV.length) $('#reviewsTrack').hidden = true;
+  if (AV.length > 2) {
+    $('#reviewsNav').hidden = false;
+    const tr = $('#reviewsTrack'), step = (d) => tr.scrollBy({ left: d * (tr.querySelector('.review').offsetWidth + 24), behavior: reduce ? 'auto' : 'smooth' });
+    $('#revPrev').addEventListener('click', () => step(-1)); $('#revNext').addEventListener('click', () => step(1));
+    tr.addEventListener('keydown', e => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
+  }
+  $('#revGoogle').href = S.avaliarGoogle || S.mapa;
+
   /* ---------- faça seu orçamento ---------- */
   const orcIds = new Set();
   const orcItens = ITENS.filter(i => i.area !== 'pesquisa');
