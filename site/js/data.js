@@ -94,9 +94,9 @@ window.AREAS = [
   { id: 'bem-estar', nome: 'Bem-estar', marca: '',
     frase: 'Um respiro no meio da semana.',
     texto: 'Spa e tratamentos injetáveis feitos por profissionais habilitados.' },
-  { id: 'pesquisa', nome: 'Pesquisa', marca: 'LADEPCS · Laboratório de Pesquisa',
+  { id: 'pesquisa', nome: 'Pesquisa', marca: 'LADEPEC · Laboratório de Delineamento de Estudos, Pesquisa e Escrita Científica em Saúde', artigo: 'o',
     frase: 'Ciência feita aqui, para gente daqui.',
-    texto: 'Estudos clínicos que trazem novos tratamentos para a região, com ética e acompanhamento próximo.' }
+    texto: 'Pesquisa clínica, delineamento de estudos e escrita científica em saúde, com ética e acompanhamento próximo.' }
 ];
 
 /* Serviços (lista enviada pela equipe). Textos ← CONFIRMAR com a equipe. */

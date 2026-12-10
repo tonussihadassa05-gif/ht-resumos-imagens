@@ -133,7 +133,7 @@
       </button>
       <div class="area-body" id="body-${a.id}"><div><div class="area-inner">
         <p class="area-frase">${esc(a.frase)}</p>
-        <p>${esc(a.texto)}${a.marca ? ` <em>Atendido pela ${esc(a.marca.split(' · ')[0])}.</em>` : ''}</p>
+        <p>${esc(a.texto)}${a.marca ? ` <em>${a.artigo === 'o' ? 'Com o' : 'Atendido pela'} ${esc(a.marca.split(' · ')[0])}.</em>` : ''}</p>
         <div class="area-services">${its.map(x => `<button class="svc" data-id="${x.id}">${esc(x.nome)}</button>`).join('')}</div>
       </div></div></div>
     </li>`;
@@ -217,7 +217,7 @@
     $('#detailName').innerHTML = [...it.nome].map(c => c === ' ' ? ' ' : `<span class="ch">${esc(c)}</span>`).join('');
     $('#detailDesc').textContent = it.desc;
     $('#detailList').innerHTML = it.destaques.map(d => `<li>${esc(d)}</li>`).join('');
-    $('#detailBrand').textContent = a.marca ? `Atendido pela ${a.marca.split(' · ')[0]}, no Meu Instituto.` : 'No Meu Instituto, no Centro de Cruzeiro do Sul.';
+    $('#detailBrand').textContent = a.marca ? `${a.artigo === 'o' ? 'Com o' : 'Atendido pela'} ${a.marca.split(' · ')[0]}, no Meu Instituto.` : 'No Meu Instituto, no Centro de Cruzeiro do Sul.';
     const ps = profsOf(it);
     $('#detailMedia').innerHTML = ps.length ? phHTML(profImg(ps[0].id), 900, 1200, ps[0].nome) : phHTML(areaImg(a.id), 900, 1100, `Foto da área ${a.nome}`);
     $('#detailProf').innerHTML = ps.map(p => `<div class="prof"><span class="label">Quem atende</span><strong>${esc(p.nome)}</strong><small>${esc(profLine(p))}</small></div>`).join('');
