@@ -52,8 +52,8 @@ window.SITE = {
 window.EQUIPE = [
   { id: 'joseane', nome: 'Dra. Joseane Tonussi', funcao: 'Cardiologista · MD, PhD',
     registro: 'CRM 1599 · RQE 681' },
-  { id: 'mona-lisa', nome: 'Mona Lisa', funcao: 'Ultrassonografia',      // ← CONFIRMAR nome completo e título
-    registro: '' }                                                       // ← PREENCHER registro (ex.: CRM)
+  { id: 'mona-lisa', nome: 'Dra. Mona Lisa', funcao: 'Médica · Pós-graduada em ultrassonografia',
+    registro: 'CRM 2937' }
 ];
 
 /* Áreas de cuidado. marca = nome da clínica interna (aparece pequeno). */
