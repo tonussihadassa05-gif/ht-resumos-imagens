@@ -103,6 +103,7 @@
   /* ---------- textos fixos ---------- */
   if (S.doctoralia) $$('.js-doc').forEach(a => { a.href = S.doctoralia; a.hidden = false; });
   $$('.js-wa').forEach(a => a.href = wa(`Olá! Vim pelo site do ${S.marca} e gostaria de agendar.`));
+  $$('.js-wa-tele').forEach(a => a.href = wa(`Olá! Vim pelo site do ${S.marca} e gostaria de agendar uma teleconsulta. Sou da cidade de: `));
   $('#heroLabel').textContent = S.cidade;
   $('#heroSlogan').textContent = S.slogan;
   $('#howAddr').textContent = `Tudo acontece na ${S.endereco}, em Cruzeiro do Sul. Uma recepção, uma equipe.`;

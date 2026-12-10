@@ -545,3 +545,17 @@ html.lenis,html.lenis body{height:auto}
 .post-foot{padding:34px var(--pad);border-top:1px solid var(--line);font-size:14px;color:var(--color-muted);text-align:center;display:flex;flex-direction:column;gap:6px}
 @media (max-width:560px){.post-more{grid-template-columns:1fr}.post-body{font-size:17px}}
 .reviews-nav[hidden],.reviews-track[hidden]{display:none}
+
+/* ---------- teleconsulta ---------- */
+.tele{background:var(--color-primary);color:var(--color-background);padding:var(--space-2xl) var(--pad);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,7vw,120px);align-items:center;border-radius:var(--radius-lg);margin:0 clamp(0px,2vw,24px)}
+.tele-lead{font-size:18px;line-height:1.6;color:rgba(244,241,234,.82);margin:24px 0 26px;max-width:500px}
+.tele-tags{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px}
+.tele-tags li{padding:8px 16px;border:1px solid rgba(244,241,234,.3);border-radius:var(--radius-pill);font-size:14px;font-weight:600}
+.tele-steps{list-style:none;display:flex;flex-direction:column}
+.tele-steps li{display:flex;gap:22px;padding:24px 0;border-top:1px solid rgba(244,241,234,.18)}
+.tele-steps li:last-child{border-bottom:1px solid rgba(244,241,234,.18)}
+.tele-steps span{font-family:var(--font-display);font-style:italic;font-size:34px;line-height:1;color:var(--color-accent);min-width:44px}
+.tele-steps h3{font-family:var(--font-display);font-weight:500;font-size:27px;line-height:1.15;margin-bottom:6px}
+.tele-steps p{font-size:15px;line-height:1.6;color:rgba(244,241,234,.75)}
+@media (max-width:1180px){.nav{display:none}.burger{display:block}}
+@media (max-width:900px){.tele{grid-template-columns:1fr;margin:0}}
