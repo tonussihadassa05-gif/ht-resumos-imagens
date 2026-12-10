@@ -34,6 +34,7 @@
   $('#fTel').textContent = S.telefone; $('#fTel').href = wa(`Olá! Vim pelo site do ${S.marca}.`); $('#fTel').target = '_blank';
   $('#fHorario').textContent = S.horario;
   $('#fClinicas').innerHTML = SECOES.map(s => `<li><a href="#sec-${s.id}">${esc(s.nome)}</a></li>`).join('');
+  $('#fMarcas').textContent = `Clínicas do Instituto: ${SECOES.filter(s => s.marca).map(s => s.marca).join(', ')}.`;
   if (S.instagram) $('#fRedes').innerHTML = `<a class="link" href="https://instagram.com/${S.instagram}" target="_blank" rel="noopener">@${esc(S.instagram)}</a>`;
   else $('#fRedesBox').innerHTML = `<h3>WhatsApp</h3><p>Fale com a recepção e tire suas dúvidas.</p>`;
   $('#mobileFoot').innerHTML = `${esc(S.endereco)} · ${esc(S.telefone)}`;
@@ -49,9 +50,10 @@
       <div class="sec-head">
         <div class="sec-cover">${ph(`assets/secoes/${s.id}.jpg`, 1600, 1200, `Capa ${s.nome}`)}</div>
         <div class="sec-copy">
-          <p class="eyebrow">${esc(s.etiqueta ? `${s.nome} · ${s.etiqueta}` : s.nome)}</p>
+          <p class="eyebrow">${esc(s.nome)}</p>
           <h2 class="sec-title">${s.titulo}</h2>
           <p class="lead">${esc(s.texto)}</p>
+          ${s.marca ? `<p class="sec-marca">Atendido pela <b>${esc(s.marca)}</b>, clínica do Meu Instituto</p>` : ''}
           <p class="sec-num">${String(i + 1).padStart(2, '0')} / ${String(SECOES.length).padStart(2, '0')} · ${itens.length} serviços</p>
         </div>
       </div>
@@ -140,14 +142,14 @@
     const s = secById[it.secao];
     detail.style.setProperty('--c1', s.cores[0]); detail.style.setProperty('--c2', s.cores[1]);
     $('#detailMarquee').textContent = `${it.nome} · ${it.nome} · `;
-    $('#detailSec').textContent = s.etiqueta ? `${s.nome} · ${s.etiqueta}` : s.nome;
+    $('#detailSec').textContent = s.marca ? `${s.nome} · ${s.marca}` : s.nome;
     $('#detailName').innerHTML = [...it.nome].map(c => c === ' ' ? ' ' : `<span class="ch">${esc(c)}</span>`).join('');
     $('#detailDesc').textContent = it.desc;
     $('#detailList').innerHTML = it.destaques.map(d => `<li>${esc(d)}</li>`).join('');
     $('#detailPrice').textContent = it.preco;
     $('#detailMedia').innerHTML = ph(`assets/itens/${it.id}.jpg`, 800, 640, it.nome, false);
     const cta = $('#detailCta');
-    cta.href = wa(`Olá! Vim pelo site do ${S.marca} e gostaria de agendar: ${it.nome} (${s.nome}).`);
+    cta.href = wa(`Olá! Vim pelo site do ${S.marca} e gostaria de agendar: ${it.nome}.`);
     cta.textContent = it.secao === 'pesquisa' ? 'Quero participar' : 'Agendar pelo WhatsApp';
     $('#detailCount').textContent = `${curIdx + 1} / ${ITENS.length}`;
     document.title = `${it.nome} · ${S.marca}`;
@@ -401,11 +403,11 @@
   }
 
   /* ---------- Títulos revelados por palavra ---------- */
-  $$('.sec-title, .cta-title').forEach(t => {
+  $$('.sec-title, .cta-title, .como-title').forEach(t => {
     const w = splitWords(t);
     gsap.from(w, { yPercent: 110, duration: 1, ease: 'expo.out', stagger: .06, scrollTrigger: { trigger: t, start: 'top 85%' } });
   });
-  $$('.sec-copy .lead, .sec-copy .eyebrow, .sec-num, .social-head .eyebrow').forEach(el =>
+  $$('.sec-copy .lead, .sec-copy .eyebrow, .sec-marca, .sec-num, .social-head .eyebrow, .step').forEach(el =>
     gsap.from(el, { autoAlpha: 0, y: 24, duration: 1, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 90%' } }));
   $$('.sec-cover').forEach(c => {
     gsap.from(c, { scale: .88, autoAlpha: 0, duration: 1.4, ease: 'expo.out', scrollTrigger: { trigger: c, start: 'top 85%' } });

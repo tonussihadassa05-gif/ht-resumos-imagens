@@ -27,36 +27,36 @@ window.SITE = {
   // Depoimentos: os marcados com exemplo:true aparecem com a etiqueta "exemplo".
   // Troque pelos depoimentos reais dos pacientes (com autorização) e apague exemplo:true.
   depoimentos: [
-    { texto: 'Fiz o Holter e os exames de sangue no mesmo dia, sem precisar viajar. Atendimento atencioso do começo ao fim.', nome: 'Paciente da Clínica do Coração', exemplo: true },
-    { texto: 'Descobri a apneia na Sonhar. Hoje acordo descansada pela primeira vez em anos.', nome: 'Paciente da Sonhar', exemplo: true },
-    { texto: 'A coleta foi rápida e o resultado chegou no WhatsApp. Muito prático.', nome: 'Paciente da Biomontes', exemplo: true },
+    { texto: 'Fiz o Holter e os exames de sangue no mesmo dia, sem precisar viajar. Atendimento atencioso do começo ao fim.', nome: 'Paciente do Holter', exemplo: true },
+    { texto: 'Descobri a apneia no exame do sono. Hoje acordo descansada pela primeira vez em anos.', nome: 'Paciente do exame do sono', exemplo: true },
+    { texto: 'A coleta foi rápida e o resultado chegou no WhatsApp. Muito prático.', nome: 'Paciente do laboratório', exemplo: true },
     { texto: 'O spa é um respiro no meio da semana. Ambiente limpo, calmo e equipe muito cuidadosa.', nome: 'Cliente do Spa', exemplo: true }
   ]
 };
 
 /* Seções (clínicas). cores: [clara, forte] */
 window.SECOES = [
-  { id: 'coracao',   nome: 'Clínica do Coração', curto: 'Coração',
+  { id: 'coracao',   nome: 'Coração', marca: 'Clínica do Coração', curto: 'Coração',
     titulo: 'Cada batida, <em>bem</em> acompanhada.',
     texto: 'Exames do coração feitos aqui, com laudo de especialista, para você não precisar sair da cidade.',
     cores: ['#F3E2DD', '#A4564A'], tom: 'claro' },
-  { id: 'sonhar',    nome: 'Sonhar', etiqueta: 'Clínica do Sono', curto: 'Sonhar',
+  { id: 'sonhar',    nome: 'Sono', marca: 'Sonhar', curto: 'Sono',
     titulo: 'Dormir bem <em>é</em> tratamento.',
-    texto: 'Ronco, cansaço e insônia têm causa e têm cuidado. A Sonhar investiga e trata o seu sono.',
+    texto: 'Ronco, cansaço e insônia têm causa e têm cuidado. Aqui a gente investiga e trata o seu sono.',
     cores: ['#E4E2F2', '#57538C'], tom: 'escuro' },
-  { id: 'ultrassom', nome: 'Ultrassonografia', curto: 'Ultrassom',
+  { id: 'ultrassom', nome: 'Exames de imagem', curto: 'Imagem',
     titulo: 'Ver por dentro, <em>com</em> delicadeza.',
     texto: 'Exames de imagem sem radiação, com aparelho moderno e explicação clara do que está sendo visto.',
     cores: ['#DCE9EE', '#3C6B7E'], tom: 'claro' },
-  { id: 'biomontes', nome: 'Biomontes', etiqueta: 'Laboratório', curto: 'Biomontes',
+  { id: 'biomontes', nome: 'Laboratório', marca: 'Biomontes', curto: 'Laboratório',
     titulo: 'Resultado <em>rápido</em>, coleta tranquila.',
     texto: 'Laboratório de análises clínicas dentro do Instituto: coleta confortável e resultado sem complicação.',
     cores: ['#E5EEDB', '#5A7B3D'], tom: 'escuro' },
-  { id: 'spa',       nome: 'Spa & Injetáveis', curto: 'Spa',
+  { id: 'spa',       nome: 'Bem-estar & estética', curto: 'Bem-estar',
     titulo: 'Um respiro <em>no meio</em> da semana.',
     texto: 'Relaxamento, cuidado com a pele e terapias injetáveis feitos por profissionais habilitados.',
     cores: ['#F4E9D9', '#A97F47'], tom: 'claro' },
-  { id: 'pesquisa',  nome: 'Centro de Pesquisa', curto: 'Pesquisa',
+  { id: 'pesquisa',  nome: 'Pesquisa', curto: 'Pesquisa',
     titulo: 'Ciência feita <em>aqui</em>, para gente daqui.',
     texto: 'Estudos clínicos que trazem novos tratamentos para a região, com ética e acompanhamento próximo.',
     cores: ['#DCE7E0', '#2F5A4D'], tom: 'escuro' }
