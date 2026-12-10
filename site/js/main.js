@@ -42,6 +42,41 @@
   $$('#teamList .ph').forEach(f => f.classList.add('arch'));
   if (!team.length) $('#equipe').hidden = true;
 
+  /* ---------- faça seu orçamento ---------- */
+  const orcIds = new Set();
+  const orcItens = ITENS.filter(i => i.area !== 'pesquisa');
+  $('#orcItens').innerHTML = AREAS.filter(a => orcItens.some(i => i.area === a.id)).map(a => `
+    <div class="orc-group"><p class="orc-area">${esc(a.nome)}</p><div class="orc-chips">
+      ${orcItens.filter(i => i.area === a.id).map(i => `<label class="chip"><input type="checkbox" value="${i.id}"><span>${esc(i.nome)}</span></label>`).join('')}
+    </div></div>`).join('');
+  const orcSync = () => {
+    $$('#orcItens input').forEach(c => { c.checked = orcIds.has(c.value); });
+    const list = orcItens.filter(i => orcIds.has(i.id));
+    $('#orcPicked').innerHTML = list.map(i => `<li>${esc(i.nome)}<button type="button" data-unpick="${i.id}" aria-label="Tirar ${esc(i.nome)}">×</button></li>`).join('');
+    $('#orcCount').textContent = list.length ? `${list.length} ${list.length > 1 ? 'serviços marcados' : 'serviço marcado'}` : 'Nenhum serviço marcado';
+    orcLink();
+    $('#orcClear').hidden = !list.length;
+    const dOrc = $('#detailOrc');
+    if (dOrc && cur >= 0) { const on = orcIds.has(ITENS[cur].id); dOrc.textContent = on ? 'No orçamento ✓' : 'Adicionar ao orçamento'; dOrc.classList.toggle('on', on); }
+  };
+  $('#orcItens').addEventListener('change', e => { const c = e.target; if (c.type !== 'checkbox') return; c.checked ? orcIds.add(c.value) : orcIds.delete(c.value); orcSync(); });
+  $('#orcPicked').addEventListener('click', e => { const b = e.target.closest('[data-unpick]'); if (b) { orcIds.delete(b.dataset.unpick); orcSync(); } });
+  $('#orcClear').addEventListener('click', () => { orcIds.clear(); orcSync(); });
+  $$('input[name="pag"]').forEach(r => r.addEventListener('change', () => { $('#orcPlanoWrap').hidden = $('input[name="pag"]:checked').value !== 'Convênio'; orcLink(); }));
+  function orcLink() {
+    const list = orcItens.filter(i => orcIds.has(i.id)), a = $('#orcSend');
+    a.setAttribute('aria-disabled', String(!list.length));
+    if (!list.length) { a.href = '#orcamento'; return; }
+    const pag = $('input[name="pag"]:checked').value, plano = $('#orcPlano').value.trim(), nome = $('#orcNome').value.trim();
+    const linhas = [`Olá! Vim pelo site do ${S.marca} e gostaria de um orçamento.`, ''];
+    if (nome) linhas.push(`Nome: ${nome}`);
+    linhas.push(`Atendimento: ${pag}${pag === 'Convênio' && plano ? ` (${plano})` : ''}`, '', 'Serviços:', ...list.map(i => `• ${i.nome}`));
+    a.href = wa(linhas.join('\n'));
+  }
+  $('#orcForm').addEventListener('submit', e => e.preventDefault());
+  $('#orcForm').addEventListener('input', orcLink);
+  $('#orcSend').addEventListener('click', e => { if (!orcIds.size) e.preventDefault(); });
+
   /* ---------- textos fixos ---------- */
   if (S.doctoralia) $$('.js-doc').forEach(a => { a.href = S.doctoralia; a.hidden = false; });
   $$('.js-wa').forEach(a => a.href = wa(`Olá! Vim pelo site do ${S.marca} e gostaria de agendar.`));
@@ -52,6 +87,11 @@
   $('#fMapa').href = S.mapa; $('#googleLink').href = S.mapa;
   $('#fTel').textContent = S.telefone; $('#fTel').href = wa(`Olá! Vim pelo site do ${S.marca}.`);
   $('#fHorario').textContent = S.horario;
+  $('#chEnd').textContent = S.endereco; $('#chCep').textContent = S.cep;
+  $('#chHora').textContent = S.horario; $('#chTel').innerHTML = `<a href="${wa(`Olá! Vim pelo site do ${S.marca}.`)}" target="_blank" rel="noopener">${esc(S.telefone)}</a>`;
+  if (S.referencia) { $('#chRef').textContent = S.referencia; $('#chRef').hidden = false; }
+  $('#chMaps').href = S.mapa;
+  $('#chWaze').href = `https://waze.com/ul?q=${encodeURIComponent(S.endereco.replace(' · ', ', ') + ', Cruzeiro do Sul, AC')}&navigate=yes`;
   $('#fAreas').innerHTML = AREAS.map(a => `<li><a href="#areas" data-open="${a.id}">${esc(a.nome)}</a></li>`).join('');
   $('#fMarcas').textContent = AREAS.filter(a => a.marca).map(a => a.marca).join(' · ');
   $('#fResp').textContent = `Responsável técnica: ${S.responsavel}`;
@@ -162,6 +202,7 @@
     const cta = $('#detailCta');
     cta.href = wa(`Olá! Vim pelo site do ${S.marca} e gostaria de agendar: ${it.nome}.`);
     cta.textContent = it.area === 'pesquisa' ? 'Quero participar' : 'Agendar pelo WhatsApp';
+    orcSync && orcSync();
     $('#detailCount').textContent = `${cur + 1} / ${ITENS.length}`;
     document.title = `${it.nome} · ${S.marca}`;
   };
@@ -194,6 +235,7 @@
   const route = () => { const h = location.hash; if (h.startsWith('#item-')) open(h.slice(6)); else close(true); };
   addEventListener('hashchange', route);
   $('#detailClose').addEventListener('click', () => close(false));
+  $('#detailOrc').addEventListener('click', () => { const id = ITENS[cur].id; orcIds.has(id) ? orcIds.delete(id) : orcIds.add(id); orcSync(); });
   $('#detailPrev').addEventListener('click', () => go(-1));
   $('#detailNext').addEventListener('click', () => go(1));
   addEventListener('keydown', e => {
@@ -340,7 +382,7 @@
   });
 
   /* linhas das listas entram em sequência */
-  ScrollTrigger.batch('.area, .travel-list li, .q, .how-steps li, .num', {
+  ScrollTrigger.batch('.area, .travel-list li, .q, .how-steps li, .num, .orc-group, .chegar-info', {
     start: 'top 92%', once: true,
     onEnter: b => gsap.from(b, { autoAlpha: 0, y: 40, duration: .9, ease: 'expo.out', stagger: .07 })
   });
@@ -365,7 +407,7 @@
   const animIn = () => {
     gsap.fromTo('#detailName .ch', { yPercent: 100, autoAlpha: 0 }, { yPercent: 0, autoAlpha: 1, duration: .8, stagger: .022, ease: 'expo.out' });
     gsap.fromTo('#detailList li', { x: 30, autoAlpha: 0 }, { x: 0, autoAlpha: 1, duration: .7, stagger: .07, ease: 'expo.out', delay: .2 });
-    gsap.fromTo(['#detailArea', '#detailDesc', '#detailBrand', '#detailCta'], { y: 16, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: .7, stagger: .05, ease: 'power3.out', delay: .1 });
+    gsap.fromTo(['#detailArea', '#detailDesc', '#detailProf', '#detailBrand', '.detail-ctas'], { y: 16, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: .7, stagger: .05, ease: 'power3.out', delay: .1 });
     gsap.fromTo('#detailMedia', { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: 1, ease: 'expo.out' });
   };
   const parts = ['.detail-bg', '.detail-inner', '.detail-nav', '.detail-close'];

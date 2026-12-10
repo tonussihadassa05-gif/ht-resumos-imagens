@@ -17,6 +17,7 @@ window.SITE = {
   mapa: 'https://www.google.com/maps/search/?api=1&query=R.+Alfredo+T%C3%A9les%2C+182+Centro+Cruzeiro+do+Sul+AC',
   doctoralia: '',                       // ← COLAR o link do perfil no Doctoralia. Vazio = botão não aparece
   instagram: '',                        // ex.: 'meuinstituto' (sem @). Vazio = não aparece
+  referencia: '',                       // ← PREENCHER ponto de referência, ex.: 'Perto da praça ...'. Vazio = não aparece
   horario: 'Segunda a sexta · horário a confirmar',   // ← CONFIRMAR
   responsavel: 'Dra. Joseane Tonussi, MD, PhD · CRM 1599 · RQE 681',
 
