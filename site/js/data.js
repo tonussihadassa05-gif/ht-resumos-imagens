@@ -94,7 +94,7 @@ window.AREAS = [
   { id: 'bem-estar', nome: 'Bem-estar', marca: '',
     frase: 'Um respiro no meio da semana.',
     texto: 'Spa e tratamentos injetáveis feitos por profissionais habilitados.' },
-  { id: 'pesquisa', nome: 'Pesquisa', marca: '',
+  { id: 'pesquisa', nome: 'Pesquisa', marca: 'LADEPCS · Laboratório de Pesquisa',
     frase: 'Ciência feita aqui, para gente daqui.',
     texto: 'Estudos clínicos que trazem novos tratamentos para a região, com ética e acompanhamento próximo.' }
 ];
