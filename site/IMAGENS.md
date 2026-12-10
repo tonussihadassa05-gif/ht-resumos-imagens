@@ -1,62 +1,46 @@
-# Fotos do site do Meu Instituto
+# Fotos do site — Meu Instituto
 
-Cada espaço de foto do site mostra o nome do arquivo e o tamanho ideal. Quando você coloca a foto na pasta com **exatamente esse nome**, ela aparece sozinha no lugar certo.
+Coloque cada foto na pasta `site/assets/fotos/` **com o nome exato** da lista.
+Ela aparece sozinha no lugar do quadro verde-claro. Não precisa mexer no código.
 
-## Regras rápidas
+**Direção das fotos:** luz natural e suave, tons quentes, ambiente limpo, plantas,
+madeira clara e um verde mais escuro. Pessoas reais, com calma e acolhimento.
+Evite banco de imagens com cara de "hospital", luz azul ou fundo branco estourado.
+Nada de logos ou textos dentro das fotos.
 
-- Formato **.jpg** (se a foto for .png ou .heic do iPhone, converta para .jpg antes).
-- Nome **igual ao da lista**: tudo minúsculo, sem acento, sem espaço.
-- Tamanho: pelo menos o indicado. Foto maior serve; o site recorta o centro.
-- Peso: tente deixar cada foto **abaixo de 400 KB** (use squoosh.app ou tinypng.com, grátis).
-- Luz natural, ambiente arrumado, nada de foto com marca de outras empresas.
-- Só use fotos de pacientes com **autorização por escrito**.
-
-## 1. Capas das clínicas (6 fotos · 1600 × 1200 px, horizontal)
-
-| Arquivo | O que mostrar |
-|---|---|
-| `assets/secoes/coracao.jpg` | **Clínica do Coração**: Sala de exames cardiológicos: aparelho de eletro ou paciente com Holter, luz clara, ambiente limpo. |
-| `assets/secoes/sonhar.jpg` | **Sonhar**: Quarto do exame do sono: cama arrumada, luz baixa e aconchegante (tons frios/lilás combinam). |
-| `assets/secoes/ultrassom.jpg` | **Ultrassonografia**: Sala de ultrassom com o aparelho e a maca; se possível, tela do aparelho ligada. |
-| `assets/secoes/biomontes.jpg` | **Biomontes**: Bancada do laboratório ou momento da coleta (braço com garrote, tubos coloridos). |
-| `assets/secoes/spa.jpg` | **Spa & Injetáveis**: Sala do spa: maca com toalhas, plantas, velas ou óleos; luz quente e suave. |
-| `assets/secoes/pesquisa.jpg` | **Centro de Pesquisa**: Equipe da pesquisa conversando ou trabalhando (jaleco, prancheta, computador). |
-
-## 2. Fotos dos serviços (21 fotos · 800 × 640 px, horizontal)
-
-Aparecem no card e na página de cada serviço.
-
-| Arquivo | Serviço | O que mostrar |
+| Arquivo | Tamanho | O que mostrar |
 |---|---|---|
-| `assets/itens/eletrocardiograma.jpg` | Eletrocardiograma | Eletrodos no peito do paciente ou o traçado do eletro impresso/na tela. |
-| `assets/itens/holter.jpg` | Holter 24h | O gravador do Holter preso à cintura ou os eletrodos no peito. |
-| `assets/itens/mapa.jpg` | MAPA 24h | O braço com o manguito da MAPA e o aparelho na cintura. |
-| `assets/itens/consulta-cardiologica.jpg` | Consulta cardiológica | Médico(a) conversando com o paciente no consultório. |
-| `assets/itens/consulta-sono.jpg` | Consulta do sono | Consulta tranquila no consultório, ou detalhe de travesseiro e luz suave. |
-| `assets/itens/polissonografia.jpg` | Polissonografia | Paciente com os sensores do exame do sono, deitado e confortável. |
-| `assets/itens/ronco-apneia.jpg` | Ronco e apneia | Pessoa dormindo tranquila (ou equipamento de CPAP, se for oferecido). |
-| `assets/itens/us-abdome.jpg` | Ultrassom de abdome | Transdutor do ultrassom sobre o abdome, com gel. |
-| `assets/itens/us-tireoide.jpg` | Ultrassom de tireoide | Transdutor no pescoço do paciente. |
-| `assets/itens/us-obstetrico.jpg` | Ultrassom obstétrico | Gestante fazendo o exame, ou a tela com a imagem do bebê. |
-| `assets/itens/us-doppler.jpg` | Doppler vascular | Exame nas pernas ou a tela colorida do Doppler. |
-| `assets/itens/check-up.jpg` | Check-up laboratorial | Tubos de coleta coloridos organizados numa estante. |
-| `assets/itens/hormonios.jpg` | Exames hormonais | Profissional manuseando amostras na bancada. |
-| `assets/itens/exames-rotina.jpg` | Exames de rotina | Recepção do laboratório ou cadeira de coleta. |
-| `assets/itens/massagem.jpg` | Massagem relaxante | Mãos fazendo massagem nas costas, com toalhas brancas. |
-| `assets/itens/drenagem.jpg` | Drenagem linfática | Drenagem nas pernas ou no abdome, ambiente claro. |
-| `assets/itens/soroterapia.jpg` | Soroterapia | Poltrona confortável com o suporte de soro. |
-| `assets/itens/toxina.jpg` | Toxina botulínica | Aplicação na testa com luva, foco no detalhe. |
-| `assets/itens/preenchimento.jpg` | Preenchimento | Profissional avaliando o rosto da paciente. |
-| `assets/itens/estudos-clinicos.jpg` | Estudos clínicos | Equipe reunida, documentos e computador. |
-| `assets/itens/seja-voluntario.jpg` | Seja voluntário | Pessoa sorrindo sendo recebida pela equipe. |
+| recepcao.jpg | 1200 × 1500 (vertical) | Recepção do instituto com luz natural |
+| detalhe-cuidado.jpg | 800 × 800 | Mãos, estetoscópio, um gesto de cuidado |
+| exame-holter.jpg | 1400 × 1100 | Paciente colocando Holter ou fazendo exame |
+| bem-estar.jpg | 700 × 700 | Spa / sala de bem-estar |
+| sono.jpg | 600 × 600 | Quarto do exame do sono |
+| espaco-1.jpg | 1200 × 900 | Ambiente do instituto (horizontal) |
+| espaco-2.jpg | 800 × 1000 | Corredor ou sala (vertical) |
+| espaco-3.jpg | 800 × 800 | Detalhe: planta, quadro, poltrona |
+| espaco-4.jpg | 1000 × 700 | Sala de exames arrumada |
+| fachada.jpg | 900 × 1100 | Fachada na R. Alfredo Téles |
+| dra-joseane.jpg | 900 × 1200 | Retrato da Dra. Joseane, discreto |
+| area-coracao.jpg | 900 × 1100 | Exame do coração (ECG, Holter, MAPA) |
+| area-sono.jpg | 900 × 1100 | Exame do sono |
+| area-imagem.jpg | 900 × 1100 | Ultrassom |
+| area-laboratorio.jpg | 900 × 1100 | Laboratório / coleta |
+| area-bem-estar.jpg | 900 × 1100 | Spa e injetáveis |
+| area-pesquisa.jpg | 900 × 1100 | Pesquisa / estudo clínico |
 
-## 3. Já prontas (não precisa fazer nada)
+**Melhor opção:** fotos reais do instituto (celular bom, de dia, sem flash).
 
-| Arquivo | O que é |
-|---|---|
-| `assets/favicon.svg` | Ícone da aba do navegador (linha do coração na cor sálvia). Troque pela logo se quiser. |
-| `assets/og/compartilhar.jpg` | Imagem que aparece quando alguém manda o link do site no WhatsApp ou Instagram (1200 × 630 px). |
+## Se quiser gerar com IA (enquanto não tem as fotos reais)
 
-## Por onde começar
+Use apenas para ambientes e detalhes. **Nunca** para a Dra. Joseane ou para a fachada,
+porque isso mostraria uma pessoa ou um lugar que não são reais.
 
-Se não der para fotografar tudo agora, comece pelas **6 capas**: são as fotos grandes e fazem a maior diferença. As dos serviços podem vir aos poucos, porque o espaço reservado já fica bonito sem foto.
+Comece todo pedido com:
+> Fotografia editorial, luz natural suave da manhã, tons quentes, paleta verde-esmeralda escuro e creme com toques dourados, ambiente de clínica boutique acolhedora, madeira clara e plantas, sem texto, sem logotipos, foco suave no fundo.
+
+Depois acrescente, por exemplo:
+- recepcao: "recepção de clínica com poltronas de linho, balcão de madeira, plantas, formato vertical"
+- detalhe-cuidado: "mãos de médica segurando estetoscópio com delicadeza, close"
+- exame-holter: "paciente sorrindo enquanto profissional ajusta um monitor Holter no peito, ambiente claro"
+- sono: "quarto de exame do sono aconchegante, cama arrumada, luz baixa e quente"
+- area-laboratorio: "bancada de laboratório limpa com tubos de coleta, luz natural"

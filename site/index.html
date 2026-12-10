@@ -3,19 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Meu Instituto · Coração, sono, imagem, laboratório e spa em Cruzeiro do Sul</title>
-<meta name="description" content="Meu Instituto reúne Clínica do Coração, Sonhar (clínica do sono), ultrassonografia, laboratório Biomontes, spa, injetáveis e centro de pesquisa no Centro de Cruzeiro do Sul, AC. Agende pelo WhatsApp.">
-<meta name="theme-color" content="#F7F4EC">
+<title>Meu Instituto · Medicina especializada e saúde integrativa em Cruzeiro do Sul</title>
+<meta name="description" content="Coração, sono, ultrassom, laboratório, bem-estar e pesquisa no mesmo endereço, no Centro de Cruzeiro do Sul, AC. Holter, MAPA e polissonografia sem precisar viajar. Agende tudo com uma só mensagem.">
+<meta name="theme-color" content="#0E5E4E">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Meu Instituto · Todo o seu cuidado, num só lugar">
-<meta property="og:description" content="Coração, sono, imagem, laboratório, spa e pesquisa no mesmo endereço em Cruzeiro do Sul, AC.">
+<meta property="og:title" content="Meu Instituto · Cuidado inteiro, num só lugar">
+<meta property="og:description" content="Medicina especializada e saúde integrativa em Cruzeiro do Sul, AC. Agende tudo com uma só mensagem.">
 <meta property="og:image" content="assets/og/compartilhar.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Fraunces:ital,opsz,wght@1,9..144,300;1,9..144,400;1,9..144,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=11">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=23">
 </head>
 <body class="is-loading">
 
@@ -23,8 +24,8 @@
 
 <!-- LOADER -->
 <div class="loader" id="loader" aria-hidden="true">
+  <img class="loader-emblem" src="assets/logos/emblema-dourado.png" alt="" width="400" height="380">
   <div class="loader-brand"><span>Meu Instituto</span></div>
-  <svg class="loader-pulse" viewBox="0 0 300 60" fill="none"><path d="M0 34 H90 l10-22 12 40 12-30 8 12 H170 C200 34 210 18 232 18 S272 44 300 30"/></svg>
   <div class="loader-count"><span id="loaderNum">0</span></div>
   <div class="loader-bar"><i id="loaderBar"></i></div>
   <div class="loader-curtain"></div>
@@ -33,144 +34,178 @@
 <!-- HEADER -->
 <header class="header" id="header">
   <a href="#topo" class="logo" aria-label="Meu Instituto, voltar ao topo">
-    <span class="logo-dot"></span><span class="logo-txt">MEU INSTITUTO</span>
+    <img src="assets/logos/emblema-verde.png" alt="" width="44" height="42"><span>Meu Instituto</span>
   </a>
   <nav class="nav" aria-label="Principal">
+    <a href="#areas">O que você precisa</a>
     <a href="#como-agendar">Como agendar</a>
-    <a href="#clinicas">Serviços</a>
-    <a href="#depoimentos">Depoimentos</a>
-    <a href="#contato">Contato</a>
+    <a href="#espaco">O espaço</a>
+    <a href="#duvidas">Dúvidas</a>
   </nav>
-  <a class="btn btn-solid btn-sm js-wa magnetic" href="#" target="_blank" rel="noopener">Agendar no WhatsApp</a>
+  <a class="btn btn-solid btn-sm js-wa magnetic" href="#" target="_blank" rel="noopener">Agendar</a>
   <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span></button>
 </header>
 
 <div class="mobile-menu" id="mobileMenu" data-lenis-prevent aria-hidden="true">
   <nav aria-label="Menu do celular">
+    <a href="#areas">O que você precisa</a>
     <a href="#como-agendar">Como agendar</a>
-    <a href="#clinicas">Serviços</a>
-    <a href="#depoimentos">Depoimentos</a>
-    <a href="#contato">Contato</a>
-    <a class="js-wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="#espaco">O espaço</a>
+    <a href="#duvidas">Dúvidas</a>
+    <a class="js-wa" href="#" target="_blank" rel="noopener">Agendar no WhatsApp</a>
   </nav>
   <p class="mobile-menu-foot" id="mobileFoot"></p>
 </div>
 
 <main id="conteudo">
 
-<!-- HERO -->
+<!-- 01 · ABERTURA -->
 <section class="hero" id="topo">
-  <div class="hero-bg" aria-hidden="true"><div class="hero-glow"></div><div class="hero-grid"></div></div>
-  <div class="hero-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-
-  <div class="hero-inner">
-    <p class="eyebrow hero-eyebrow"><span class="dot"></span><span id="heroCity"></span></p>
-    <h1 class="hero-title" id="heroTitle"></h1>
-    <p class="hero-sub" id="heroSub"></p>
+  <div class="hero-copy">
+    <p class="label" id="heroLabel"></p>
+    <h1 class="hero-title" id="heroTitle">
+      <span class="ln"><span class="ln-in">Cuidado</span></span>
+      <span class="ln"><span class="ln-in">inteiro, <em>num só</em></span></span>
+      <span class="ln"><span class="ln-in">lugar.</span></span>
+    </h1>
+    <p class="hero-sub">Coração, sono, imagem, laboratório e bem-estar no mesmo endereço. Você manda uma mensagem e a gente organiza o resto.</p>
     <div class="hero-ctas">
-      <a class="btn btn-solid js-wa magnetic" href="#" target="_blank" rel="noopener">Agendar agora</a>
-      <a class="btn btn-line magnetic" href="#clinicas">Ver serviços</a>
+      <a class="btn btn-solid js-wa magnetic" href="#" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+      <a class="btn btn-text" href="#areas">O que você precisa? <span aria-hidden="true">↓</span></a>
     </div>
   </div>
-
-  <div class="hero-emblem" aria-hidden="true">
-    <svg viewBox="0 0 400 400" fill="none">
-      <circle class="em-ring r1" cx="200" cy="200" r="190"/>
-      <circle class="em-ring r2" cx="200" cy="200" r="150"/>
-      <circle class="em-core" cx="200" cy="200" r="110"/>
-      <path class="em-line" d="M40 210 H140 l14-44 18 86 18-62 12 20 H250 C280 210 292 176 318 176 S352 222 372 206"/>
-      <circle class="em-spot" cx="318" cy="176" r="7"/>
-    </svg>
+  <div class="hero-visual">
+    <figure class="ph arch hero-main" data-src="assets/fotos/recepcao.jpg" data-w="1200" data-h="1500" data-alt="Recepção do Meu Instituto com luz natural" data-eager></figure>
+    <figure class="ph hero-detail" data-src="assets/fotos/detalhe-cuidado.jpg" data-w="800" data-h="800" data-alt="Detalhe de cuidado: mãos e estetoscópio" data-eager></figure>
+    <p class="hero-note"><span class="label">Sem precisar viajar</span><em>Holter, MAPA e polissonografia</em> aqui em Cruzeiro do Sul.</p>
   </div>
-
-  <div class="hero-strip">
-    <div class="stat"><strong data-count="6">6</strong><span>áreas de cuidado</span></div>
-    <div class="stat"><strong data-count="21" id="statItens">21</strong><span>exames e tratamentos</span></div>
-    <div class="stat"><strong data-count="1">1</strong><span>contato para agendar tudo</span></div>
+  <div class="hero-foot">
+    <span id="heroSlogan"></span>
+    <span>Cruzeiro do Sul · AC</span>
   </div>
 </section>
 
-<!-- COMO AGENDAR -->
-<section class="como" id="como-agendar">
-  <div class="como-head">
-    <p class="eyebrow">Como agendar</p>
-    <h2 class="como-title">Tudo num lugar, <em>tudo</em> numa mensagem.</h2>
-    <p class="como-lead">Coração, sono, ultrassom, laboratório e bem-estar ficam no mesmo endereço e são marcados pela mesma secretária. Você não precisa saber qual clínica faz o quê: é só dizer o que precisa.</p>
+<!-- 02 · O QUE VOCÊ PRECISA HOJE? -->
+<section class="areas" id="areas">
+  <div class="areas-head">
+    <p class="label">02 · Áreas de cuidado</p>
+    <h2 class="title">O que você <em>precisa</em> hoje?</h2>
+    <p class="areas-lead">Toque numa área para ver os serviços. Não precisa saber qual clínica faz o quê: tudo é agendado no mesmo lugar.</p>
   </div>
-  <ol class="steps">
-    <li class="step"><span class="step-n">1</span><h3>Mande uma mensagem</h3><p>Diga o que você precisa: consulta, exame ou procedimento. Pode pedir mais de um de uma vez.</p></li>
-    <li class="step"><span class="step-n">2</span><h3>A secretária organiza</h3><p>Ela encontra os horários, de preferência no mesmo dia, e já te passa o preparo de cada exame.</p></li>
-    <li class="step"><span class="step-n">3</span><h3>Venha a um só endereço</h3><p>Tudo acontece na R. Alfredo Téles, 182, no Centro de Cruzeiro do Sul.</p></li>
+  <ol class="area-list" id="areaList"></ol>
+</section>
+
+<!-- 03 · COMO AGENDAR -->
+<section class="how curved" id="como-agendar">
+  <div class="how-head">
+    <p class="label label-light">03 · Como agendar</p>
+    <h2 class="title light">Uma mensagem. <em>Uma</em> secretária. Um endereço.</h2>
+  </div>
+  <ol class="how-steps">
+    <li><span class="how-n">i</span><h3>Diga o que você precisa</h3><p>Consulta, exame ou procedimento. Pode pedir mais de um na mesma mensagem.</p></li>
+    <li><span class="how-n">ii</span><h3>A secretária organiza</h3><p>Ela encontra os horários, tenta juntar tudo no menor número de vindas e te passa o preparo de cada exame.</p></li>
+    <li><span class="how-n">iii</span><h3>Venha uma vez só</h3><p id="howAddr"></p></li>
   </ol>
-  <a class="btn btn-solid btn-lg js-wa magnetic" href="#" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+  <a class="btn btn-gold btn-lg js-wa magnetic" href="#" target="_blank" rel="noopener">Começar pelo WhatsApp</a>
 </section>
 
-<!-- MANIFESTO -->
-<section class="manifesto" id="sobre">
-  <p class="eyebrow">Por que existimos</p>
-  <p class="manifesto-text" id="manifesto"></p>
-</section>
-
-<!-- VITRINE -->
-<div class="secbar" id="secbar" aria-label="Clínicas">
-  <div class="secbar-track" id="secbarTrack"><span class="secbar-pill" id="secbarPill"></span></div>
-</div>
-<div id="clinicas" class="vitrine"></div>
-
-<!-- PROVA SOCIAL -->
-<section class="social" id="depoimentos">
-  <div class="social-head">
-    <p class="eyebrow">Quem passou por aqui</p>
-    <h2 class="sec-title">Cuidado que <em>se sente</em>.</h2>
-  </div>
-  <div class="carousel" id="carousel" tabindex="0" aria-label="Depoimentos, arraste para os lados">
-    <div class="carousel-track" id="carouselTrack"></div>
-  </div>
-  <div class="numbers">
-    <div><strong data-count="6">6</strong><span>áreas de cuidado</span></div>
-    <div><strong data-count="21" class="js-count-itens">21</strong><span>exames e tratamentos</span></div>
-    <div><strong data-count="1">1</strong><span>secretária para tudo</span></div>
-    <div><strong data-count="1">1</strong><span>endereço para tudo</span></div>
+<!-- 04 · SEM PRECISAR VIAJAR -->
+<section class="travel" id="sem-viajar">
+  <figure class="ph travel-img" data-src="assets/fotos/exame-holter.jpg" data-w="1400" data-h="1100" data-alt="Paciente com Holter em sala de exames"></figure>
+  <div class="travel-copy">
+    <p class="label">04 · Sem precisar viajar</p>
+    <h2 class="title">Exames que antes <em>pediam estrada</em>, agora ficam a poucos minutos.</h2>
+    <ul class="travel-list" id="travelList"></ul>
   </div>
 </section>
 
-<!-- CHAMADA FINAL -->
-<section class="cta" id="agendar">
-  <svg class="cta-pulse" viewBox="0 0 1200 120" fill="none" aria-hidden="true"><path d="M0 70 H420 l20-48 24 92 24-66 16 22 H700 C780 70 800 30 860 30 S960 100 1200 60"/></svg>
-  <p class="eyebrow">Agende hoje</p>
-  <h2 class="cta-title">Seu cuidado <em>começa</em><br>com uma mensagem.</h2>
-  <a class="btn btn-solid btn-lg js-wa magnetic" href="#" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+<!-- 05 · SAÚDE INTEGRATIVA -->
+<section class="integra curved-soft" id="integrativa">
+  <p class="label">05 · Saúde integrativa</p>
+  <p class="integra-text" id="integraText">O coração sente quando o sono vai mal. O sono sente quando o corpo está cansado. Por isso a gente olha para você inteiro: medicina especializada e bem-estar trabalhando juntos, no mesmo lugar, com a mesma equipe.</p>
+  <figure class="ph round integra-a" data-src="assets/fotos/bem-estar.jpg" data-w="700" data-h="700" data-alt="Sala de bem-estar com luz suave"></figure>
+  <figure class="ph round integra-b" data-src="assets/fotos/sono.jpg" data-w="600" data-h="600" data-alt="Quarto do exame do sono"></figure>
+</section>
+
+<!-- 06 · O ESPAÇO -->
+<section class="space" id="espaco">
+  <div class="space-head">
+    <p class="label">06 · O espaço</p>
+    <h2 class="title">Pensado para você <em>se sentir</em> em casa.</h2>
+  </div>
+  <div class="space-grid">
+    <figure class="ph s1" data-src="assets/fotos/espaco-1.jpg" data-w="1200" data-h="900" data-alt="Ambiente do Instituto"></figure>
+    <figure class="ph s2" data-src="assets/fotos/espaco-2.jpg" data-w="800" data-h="1000" data-alt="Sala de atendimento"></figure>
+    <figure class="ph s3" data-src="assets/fotos/espaco-3.jpg" data-w="800" data-h="800" data-alt="Detalhe da decoração"></figure>
+    <figure class="ph s4" data-src="assets/fotos/espaco-4.jpg" data-w="1000" data-h="700" data-alt="Equipe do Instituto"></figure>
+    <figure class="ph s5" data-src="assets/fotos/fachada.jpg" data-w="900" data-h="1100" data-alt="Fachada do Meu Instituto"></figure>
+  </div>
+</section>
+
+<!-- 07 · QUEM ESTÁ POR TRÁS -->
+<section class="founder" id="quem">
+  <figure class="ph arch founder-img" data-src="assets/fotos/dra-joseane.jpg" data-w="900" data-h="1200" data-alt="Dra. Joseane Tonussi"></figure>
+  <div class="founder-copy">
+    <p class="label">07 · Quem está por trás</p>
+    <!-- Se a Dra. quiser, troque este texto por uma frase dela, entre aspas. -->
+    <p class="founder-quote">Todas as áreas do Instituto trabalham sob a mesma direção médica, para que o cuidado com você siga um só caminho.</p>
+    <p class="founder-name">Dra. Joseane Tonussi</p>
+    <p class="founder-role">Cardiologista · MD, PhD · CRM 1599 · RQE 681<br>Fundadora e responsável técnica do Meu Instituto</p>
+  </div>
+</section>
+
+<!-- 08 · NÚMEROS -->
+<section class="numbers" id="numeros">
+  <div class="numbers-row" id="numbersRow"></div>
+  <a class="btn btn-text" id="googleLink" href="#" target="_blank" rel="noopener">Ver o Instituto no Google <span aria-hidden="true">→</span></a>
+</section>
+
+<!-- 09 · CONVÊNIOS E DÚVIDAS -->
+<section class="faq" id="duvidas">
+  <div class="faq-side">
+    <p class="label">09 · Convênios e dúvidas</p>
+    <h2 class="title">Antes de <em>vir</em>.</h2>
+    <div class="convenios" id="convenios"></div>
+  </div>
+  <div class="faq-list" id="faqList"></div>
+</section>
+
+<!-- 10 · CONVITE FINAL -->
+<section class="final curved" id="agendar">
+  <p class="label label-light">Agende hoje</p>
+  <h2 class="final-title">Seu cuidado <em>começa</em> com uma mensagem.</h2>
+  <a class="btn btn-gold btn-lg js-wa magnetic" href="#" target="_blank" rel="noopener">Chamar no WhatsApp</a>
 </section>
 
 </main>
 
-<!-- RODAPÉ -->
 <footer class="footer" id="contato">
-  <div class="footer-cols">
-    <div><h3>Endereço</h3><p id="fEnd"></p><a id="fMapa" href="#" target="_blank" rel="noopener" class="link">Abrir no mapa →</a></div>
-    <div><h3>Contato</h3><p><a id="fTel" class="link" href="#"></a></p><p id="fHorario"></p></div>
-    <div><h3>Serviços</h3><ul id="fClinicas"></ul><p class="f-marcas" id="fMarcas"></p></div>
-    <div id="fRedesBox"><h3>Redes</h3><p id="fRedes"></p></div>
+  <div class="footer-top">
+    <img class="footer-logo" src="assets/logos/meu-instituto-dourado.png" alt="Meu Instituto · Medicina especializada e saúde integrativa" width="900" height="522" loading="lazy">
+    <div class="footer-cols">
+      <div><h3>Endereço</h3><p id="fEnd"></p><a id="fMapa" class="link" href="#" target="_blank" rel="noopener">Abrir no mapa →</a></div>
+      <div><h3>Contato</h3><p><a id="fTel" class="link" href="#" target="_blank" rel="noopener"></a></p><p id="fHorario"></p></div>
+      <div><h3>Áreas</h3><ul id="fAreas"></ul></div>
+      <div><h3>Clínicas do Instituto</h3><p id="fMarcas"></p></div>
+    </div>
   </div>
-  <p class="footer-giant" aria-hidden="true">Meu Instituto</p>
   <p class="footer-legal"><span id="fResp"></span><br>© <span id="ano"></span> Meu Instituto · Cruzeiro do Sul, AC</p>
 </footer>
 
-<!-- DETALHE -->
+<!-- DETALHE DO SERVIÇO -->
 <div class="detail" id="detail" data-lenis-prevent role="dialog" aria-modal="true" aria-labelledby="detailName" hidden>
   <span class="detail-burst" aria-hidden="true"></span>
   <div class="detail-bg"></div>
-  <p class="detail-marquee" aria-hidden="true"><span id="detailMarquee"></span></p>
   <button class="detail-close" id="detailClose" aria-label="Fechar">×</button>
   <div class="detail-inner">
     <div class="detail-media" id="detailMedia"></div>
     <div class="detail-info">
-      <p class="eyebrow" id="detailSec"></p>
+      <p class="label" id="detailArea"></p>
       <h2 class="detail-name" id="detailName"></h2>
       <p class="detail-desc" id="detailDesc"></p>
       <ul class="detail-list" id="detailList"></ul>
-      <p class="detail-price" id="detailPrice"></p>
-      <a class="btn btn-solid btn-lg magnetic" id="detailCta" href="#" target="_blank" rel="noopener">Agendar no WhatsApp</a>
+      <p class="detail-brand" id="detailBrand"></p>
+      <a class="btn btn-solid btn-lg" id="detailCta" href="#" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
     </div>
   </div>
   <div class="detail-nav">
@@ -180,12 +215,14 @@
   </div>
 </div>
 
+<!-- imagem que acompanha o mouse na lista de áreas (computador) -->
+<div class="float-img" id="floatImg" aria-hidden="true"></div>
 <div class="cursor" aria-hidden="true"><span class="cursor-dot"></span><span class="cursor-ring"><b>Ver</b></span></div>
 
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.30/dist/lenis.min.js" defer></script>
-<script src="js/data.js?v=10" defer></script>
-<script src="js/main.js?v=10" defer></script>
+<script src="js/data.js?v=20" defer></script>
+<script src="js/main.js?v=21" defer></script>
 </body>
 </html>
