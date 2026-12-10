@@ -21,10 +21,11 @@ Nada de logos ou textos dentro das fotos.
 | espaco-4.jpg | 1000 × 700 | Sala de exames arrumada |
 | fachada.jpg | 900 × 1100 | Fachada na R. Alfredo Téles |
 | dra-joseane.jpg | 900 × 1200 | Retrato da Dra. Joseane, discreto |
-| area-coracao.jpg | 900 × 1100 | Exame do coração (ECG, Holter, MAPA) |
-| area-sono.jpg | 900 × 1100 | Exame do sono |
+| area-coracao.jpg | 900 × 1100 | Exame do coração (ECG, eco, teste de esforço) |
+| area-sono.jpg | 900 × 1100 | Exame do sono, EEG, espirometria |
 | area-imagem.jpg | 900 × 1100 | Ultrassom |
 | area-laboratorio.jpg | 900 × 1100 | Laboratório / coleta |
+| area-metabolismo.jpg | 900 × 1100 | Bioimpedância, emagrecimento, menopausa |
 | area-bem-estar.jpg | 900 × 1100 | Spa e injetáveis |
 | area-pesquisa.jpg | 900 × 1100 | Pesquisa / estudo clínico |
 
