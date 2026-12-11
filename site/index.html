@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meu Instituto · Medicina especializada e saúde integrativa em Cruzeiro do Sul</title>
+<meta name="claude:search" content="Site de uma clínica de medicina especializada e saúde integrativa, em verde esmeralda e dourado. O visitante vê as áreas de cuidado, os exames e tratamentos, a equipe e as dúvidas frequentes, e agenda pelo WhatsApp. Lembra um site de clínica boutique ou hotel de bem-estar.">
+<meta name="description" content="Clínica em Cruzeiro do Sul, AC: ecocardiograma todos os dias, Holter, MAPA, polissonografia, ultrassom, laboratório, check-up do coração e da menopausa. Teleconsulta para todo o Brasil. Agende pelo WhatsApp.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalClinic", "name": "Meu Instituto", "description": "Medicina especializada e saúde integrativa em Cruzeiro do Sul, AC: coração, sono, ultrassonografia, laboratório, check-ups, bem-estar, pesquisa e teleconsulta.", "url": "https://meuinstitutoczs.com.br/", "image": "https://meuinstitutoczs.com.br/assets/og/compartilhar.jpg", "telephone": "+55 68 99993-3487", "address": {"@type": "PostalAddress", "streetAddress": "R. Alfredo Téles, 182, Centro", "addressLocality": "Cruzeiro do Sul", "addressRegion": "AC", "postalCode": "69980-000", "addressCountry": "BR"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "18:00"}], "medicalSpecialty": "Cardiovascular", "availableService": [{"@type": "MedicalProcedure", "name": "Ecocardiograma"}, {"@type": "MedicalProcedure", "name": "Eletrocardiograma"}, {"@type": "MedicalProcedure", "name": "Teste ergométrico"}, {"@type": "MedicalProcedure", "name": "Holter 24h"}, {"@type": "MedicalProcedure", "name": "MAPA 24h"}, {"@type": "MedicalProcedure", "name": "Polissonografia"}, {"@type": "MedicalProcedure", "name": "Eletroencefalograma"}, {"@type": "MedicalProcedure", "name": "Espirometria"}, {"@type": "MedicalProcedure", "name": "Ultrassonografia"}, {"@type": "MedicalProcedure", "name": "Exames laboratoriais"}, {"@type": "MedicalProcedure", "name": "Bioimpedância"}, {"@type": "MedicalProcedure", "name": "Teleconsulta"}], "employee": [{"@type": "Physician", "name": "Dra. Joseane Tonussi", "medicalSpecialty": "Cardiovascular"}]}</script>
+<meta name="theme-color" content="#0E5E4E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Meu Instituto · Cuidado inteiro, num só lugar">
+<meta property="og:description" content="Medicina especializada e saúde integrativa em Cruzeiro do Sul, AC. Agende tudo com uma só mensagem.">
+<link rel="canonical" href="https://meuinstitutoczs.com.br/">
+<meta property="og:url" content="https://meuinstitutoczs.com.br/">
+<meta property="og:image" content="https://meuinstitutoczs.com.br/assets/og/compartilhar.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=74">
+</head>
+<body class="is-loading">
+
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- LOADER -->
+<div class="loader" id="loader" aria-hidden="true">
+  <img class="loader-emblem" src="assets/logos/emblema-dourado.png" alt="" width="400" height="380">
+  <div class="loader-brand"><span>Meu Instituto</span></div>
+  <div class="loader-count"><span id="loaderNum">0</span></div>
+  <div class="loader-bar"><i id="loaderBar"></i></div>
+  <div class="loader-curtain"></div>
+</div>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <a href="#topo" class="logo" aria-label="Meu Instituto, voltar ao topo">
+    <img class="logo-g" src="assets/logos/emblema-verde.png" alt="" width="44" height="42"><img class="logo-d" src="assets/logos/emblema-dourado.png" alt="" width="44" height="42"><span>Meu Instituto</span>
+  </a>
+  <nav class="nav" aria-label="Principal">
+    <a href="#areas">Serviços</a>
+    <a href="#checkups">Check-ups</a>
+    <a href="#teleconsulta">Teleconsulta</a>
+    <a href="#orcamento">Orçamento</a>
+    <a href="#dicas">Dicas de saúde</a>
+    <a href="#ladepec">Pesquisa</a>
+    <a href="#como-chegar">Como chegar</a>
+  </nav>
+  <a class="btn btn-solid btn-sm js-agendar magnetic" href="#" target="_blank" rel="noopener">Agendar</a>
+  <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span></button>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" data-lenis-prevent aria-hidden="true">
+  <nav aria-label="Menu do celular">
+    <a href="#areas">Serviços</a>
+    <a href="#checkups">Check-ups</a>
+    <a href="#teleconsulta">Teleconsulta</a>
+    <a href="#orcamento">Orçamento</a>
+    <a href="#dicas">Dicas de saúde</a>
+    <a href="#ladepec">Pesquisa</a>
+    <a href="#como-chegar">Como chegar</a>
+    <a class="js-agendar" href="#" target="_blank" rel="noopener">Agendar no Doctoralia</a>
+    <a class="js-wa" href="#" target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </nav>
+  <p class="mobile-menu-foot" id="mobileFoot"></p>
+</div>
+
+<main id="conteudo">
+
+<!-- 01 · ABERTURA -->
+<section class="hero" id="topo">
+  <!-- FOTO DE FUNDO: coloque a foto do Instituto em assets/fotos/fundo-instituto.jpg (2400 × 1500, horizontal) -->
+  <figure class="ph hero-bg" data-src="assets/fotos/fundo-instituto.jpg" data-w="2400" data-h="1500" data-alt="Sala de espera do Meu Instituto" data-eager></figure>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="hero-copy">
+    <p class="label" id="heroLabel"></p>
+    <h1 class="hero-title" id="heroTitle">
+      <span class="ln"><span class="ln-in">Cuidado</span></span>
+      <span class="ln"><span class="ln-in">inteiro, <em>num só</em></span></span>
+      <span class="ln"><span class="ln-in">lugar.</span></span>
+    </h1>
+    <p class="hero-sub">Coração, sono, ultrassom, laboratório, emagrecimento e bem-estar no mesmo endereço. Escolha o horário pelo Doctoralia, em poucos cliques.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-gold js-agendar magnetic" href="#" target="_blank" rel="noopener">Agendar pelo Doctoralia</a>
+      <a class="btn btn-text" href="#areas">O que você precisa? <span aria-hidden="true">↓</span></a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <p class="hero-note"><span class="label">Sem precisar viajar</span><em>Ecocardiograma todos os dias</em>, além de Holter, MAPA e polissonografia, aqui em Cruzeiro do Sul.</p>
+  </div>
+  <div class="hero-foot">
+    <span id="heroSlogan"></span>
+    <span>Cruzeiro do Sul · AC</span>
+  </div>
+</section>
+
+<!-- 02 · O QUE VOCÊ PRECISA HOJE? -->
+<section class="areas" id="areas">
+  <div class="areas-head">
+    <p class="label">Conheça nossos serviços</p>
+    <h2 class="title">O que você <em>precisa</em> hoje?</h2>
+    <p class="areas-lead">Toque numa área para ver os serviços. Não precisa saber qual clínica faz o quê: tudo é agendado no mesmo lugar.</p>
+  </div>
+  <ol class="area-list" id="areaList"></ol>
+</section>
+
+
+<!-- CHECK-UPS EM DESTAQUE -->
+<section class="checks" id="checkups">
+  <div class="checks-head">
+    <p class="label">Check-ups</p>
+    <h2 class="title">Cuide <em>antes</em> de precisar.</h2>
+  </div>
+  <div class="checks-grid" id="checksGrid"></div>
+</section>
+
+<!-- 03 · COMO AGENDAR -->
+<section class="how curved" id="como-agendar">
+  <div class="how-head">
+    <p class="label label-light">Como agendar</p>
+    <h2 class="title light">Agende em <em>poucos</em> cliques.</h2>
+  </div>
+  <ol class="how-steps">
+    <li><span class="how-n">i</span><h3>Escolha o horário</h3><p>No Doctoralia você vê os horários livres e marca na hora, a qualquer hora do dia.</p></li>
+    <li><span class="how-n">ii</span><h3>Receba a confirmação</h3><p>A confirmação e o lembrete chegam no seu celular. Precisa de mais de um exame? A secretária ajuda a juntar tudo no menor número de vindas.</p></li>
+    <li><span class="how-n">iii</span><h3>Depois, conte como foi</h3><p>Sua avaliação no Doctoralia ajuda outras pessoas a se cuidarem também.</p><p id="howAddr" hidden></p></li>
+  </ol>
+  <div class="cta-pair">
+    <a class="btn btn-gold btn-lg js-agendar magnetic" href="#" target="_blank" rel="noopener">Agendar pelo Doctoralia</a>
+    <a class="btn btn-text js-wa" href="#" target="_blank" rel="noopener">Prefere falar com a secretária? WhatsApp <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+
+<!-- FAÇA SEU ORÇAMENTO -->
+<section class="orc" id="orcamento">
+  <div class="orc-head">
+    <p class="label">Faça seu orçamento</p>
+    <h2 class="title">Monte o seu <em>orçamento</em>.</h2>
+    <p class="orc-lead">Marque o que você precisa. A mensagem vai pronta para o WhatsApp, e a secretária responde com os valores e os horários.</p>
+  </div>
+  <form class="orc-form" id="orcForm" novalidate>
+    <div class="orc-main">
+      <fieldset class="orc-step">
+        <legend><span class="orc-n">1</span>O que você precisa?</legend>
+        <div id="orcItens"></div>
+      </fieldset>
+      <fieldset class="orc-step">
+        <legend><span class="orc-n">2</span>Como vai ser o atendimento?</legend>
+        <div class="orc-pay">
+          <label class="chip"><input type="radio" name="pag" value="Particular" checked><span>Particular</span></label>
+          <label class="chip"><input type="radio" name="pag" value="Convênio"><span>Convênio</span></label>
+        </div>
+        <label class="orc-field" id="orcPlanoWrap" hidden>Qual o seu plano?<input id="orcPlano" type="text" autocomplete="off" placeholder="Ex.: nome do convênio"></label>
+      </fieldset>
+      <fieldset class="orc-step">
+        <legend><span class="orc-n">3</span>Seu nome <small>(opcional)</small></legend>
+        <label class="orc-field"><span class="sr">Seu nome</span><input id="orcNome" type="text" autocomplete="name" placeholder="Como podemos te chamar?"></label>
+      </fieldset>
+    </div>
+    <aside class="orc-sum" aria-live="polite">
+      <p class="label">Seu orçamento</p>
+      <p class="orc-count" id="orcCount">Nenhum serviço marcado</p>
+      <ul class="orc-picked" id="orcPicked"></ul>
+      <a class="btn btn-solid btn-lg" id="orcSend" href="#" target="_blank" rel="noopener" aria-disabled="true">Pedir orçamento no WhatsApp</a>
+      <button class="orc-clear" id="orcClear" type="button" hidden>Limpar tudo</button>
+      <p class="orc-note">Os valores mudam conforme o exame e o convênio, por isso a secretária confirma tudo com você.</p>
+    </aside>
+  </form>
+</section>
+
+<!-- 04 · SEM PRECISAR VIAJAR -->
+<section class="travel" id="sem-viajar">
+  <figure class="ph travel-img" data-src="assets/fotos/exame-holter.jpg" data-w="1400" data-h="1100" data-alt="Sala de exames do coração, com esteira do teste ergométrico"></figure>
+  <div class="travel-copy">
+    <p class="label">Sem precisar viajar</p>
+    <h2 class="title">Exames que antes <em>pediam estrada</em>, agora ficam a poucos minutos.</h2>
+    <ul class="travel-list" id="travelList"></ul>
+  </div>
+</section>
+
+
+<!-- TELECONSULTA (pacientes de outras cidades) -->
+<section class="tele" id="teleconsulta">
+  <div class="tele-copy">
+    <p class="label label-light">Teleconsulta</p>
+    <h2 class="title light">Mora em outra cidade? <em>Consulte</em> de onde estiver.</h2>
+    <p class="tele-lead">Consulta por vídeo com a Dra. Joseane Tonussi, cardiologista, pelo celular ou pelo computador. Sem estrada, sem sala de espera.</p>
+    <ul class="tele-tags">
+      <li>Cardiologia</li><li>Medicina integrativa</li><li>Retornos e resultados de exames</li>
+    </ul>
+    <div class="cta-pair">
+      <a class="btn btn-gold btn-lg js-agendar magnetic" href="#" target="_blank" rel="noopener">Agendar teleconsulta</a>
+      <a class="btn btn-text js-wa-tele" href="#" target="_blank" rel="noopener">ou pelo WhatsApp <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+  <ol class="tele-steps">
+    <li><span>i</span><div><h3>Escolha o horário</h3><p>No Doctoralia, toque em "Teleconsulta" e escolha o horário. Se preferir, a secretária marca pelo WhatsApp.</p></div></li>
+    <li><span>ii</span><div><h3>Receba o link</h3><p>No dia, chega um link para a chamada de vídeo. Não precisa instalar nada difícil.</p></div></li>
+    <li><span>iii</span><div><h3>Consulte com calma</h3><p>Tenha à mão seus exames e a lista dos remédios que você usa.</p></div></li>
+    <li><span>iv</span><div><h3>Documentos digitais</h3><p>Receitas e pedidos de exame chegam com assinatura digital. Os exames você pode fazer perto de casa ou aqui no Instituto.</p></div></li>
+  </ol>
+</section>
+
+<!-- 05 · SAÚDE INTEGRATIVA -->
+<section class="integra curved-soft" id="integrativa">
+  <p class="label">Saúde integrativa</p>
+  <p class="integra-text" id="integraText">O coração sente quando o sono vai mal. O sono sente quando o corpo está cansado. Por isso a gente olha para você inteiro: medicina especializada e bem-estar trabalhando juntos, no mesmo lugar, com a mesma equipe.</p>
+  <figure class="ph round integra-a" data-src="assets/fotos/bem-estar.jpg" data-w="700" data-h="700" data-alt="Sala de bem-estar"></figure>
+  <figure class="ph round integra-b" data-src="assets/fotos/sono.jpg" data-w="600" data-h="600" data-alt="Sala com poltronas confortáveis"></figure>
+</section>
+
+<!-- 06 · O ESPAÇO -->
+<section class="space" id="espaco">
+  <div class="space-head">
+    <p class="label">O espaço</p>
+    <h2 class="title">Pensado para você <em>se sentir</em> em casa.</h2>
+  </div>
+  <div class="space-grid">
+    <figure class="ph s1" data-src="assets/fotos/espaco-1.jpg" data-w="1200" data-h="900" data-alt="Recepção do Meu Instituto"></figure>
+    <figure class="ph s2" data-src="assets/fotos/espaco-2.jpg" data-w="800" data-h="1000" data-alt="Consultório"></figure>
+    <figure class="ph s3" data-src="assets/fotos/espaco-3.jpg" data-w="800" data-h="800" data-alt="Diplomas e certificados"></figure>
+    <figure class="ph s4" data-src="assets/fotos/espaco-4.jpg" data-w="1000" data-h="700" data-alt="Sala de atendimento"></figure>
+    <figure class="ph s5" data-src="assets/fotos/fachada.jpg" data-w="900" data-h="1100" data-alt="Fachada do Meu Instituto"></figure>
+  </div>
+</section>
+
+<!-- 07 · QUEM ESTÁ POR TRÁS -->
+<section class="founder" id="quem">
+  <figure class="ph arch founder-img" data-src="assets/equipe/joseane.jpg" data-w="900" data-h="1200" data-alt="Dra. Joseane Tonussi"></figure>
+  <div class="founder-copy">
+    <p class="label">Quem cuida de você</p>
+    <!-- Se a Dra. quiser, troque este texto por uma frase dela, entre aspas. -->
+    <p class="founder-quote">Todas as áreas do Instituto trabalham sob a mesma direção médica, para que o cuidado com você siga um só caminho.</p>
+    <p class="founder-name">Dra. Joseane Tonussi</p>
+    <p class="founder-role">Cardiologista · MD, PhD · CRM 1599 · RQE 681<br>Fundadora e responsável técnica do Meu Instituto</p>
+  </div>
+</section>
+
+<section class="team" id="equipe" aria-labelledby="teamTitle">
+  <p class="label" id="teamTitle">A equipe</p>
+  <ul class="team-list" id="teamList"></ul>
+</section>
+
+<!-- 08 · NÚMEROS -->
+<section class="numbers" id="numeros">
+  <div class="numbers-row" id="numbersRow"></div>
+  <a class="btn btn-text" id="googleLink" href="#" target="_blank" rel="noopener">Ver o Instituto no Google <span aria-hidden="true">→</span></a>
+</section>
+
+
+<!-- AVALIAÇÕES -->
+<section class="reviews" id="avaliacoes">
+  <div class="reviews-head">
+    <p class="label">Avaliações</p>
+    <h2 class="title">O que dizem <em>nossos</em> pacientes.</h2>
+    <p class="reviews-score" id="reviewsScore"></p>
+  </div>
+  <div class="reviews-track" id="reviewsTrack" tabindex="0" aria-label="Avaliações de pacientes"></div>
+  <div class="reviews-nav" id="reviewsNav" hidden>
+    <button type="button" id="revPrev" aria-label="Avaliação anterior">←</button>
+    <button type="button" id="revNext" aria-label="Próxima avaliação">→</button>
+  </div>
+  <div class="reviews-cta">
+    <p>Já foi atendido no Instituto? <strong>Conte como foi.</strong> Sua opinião ajuda outras pessoas a se cuidarem também.</p>
+    <div class="reviews-btns">
+      <a class="btn btn-solid js-agendar" href="#" target="_blank" rel="noopener">Avaliar no Doctoralia</a>
+      <a class="btn btn-line" id="revGoogle" href="#" target="_blank" rel="noopener">Avaliar no Google</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- DICAS DE SAÚDE (BLOG) -->
+<section class="dicas" id="dicas">
+  <div class="dicas-head">
+    <p class="label">Dicas de saúde</p>
+    <h2 class="title">Para ler em <em>dois</em> minutos.</h2>
+  </div>
+  <ul class="dicas-list">
+    <li><a class="dica" href="blog/ronco-e-apneia-do-sono.html"><span class="dica-tag">Sono</span><strong>Ronco alto toda noite pode ser apneia do sono</strong><span class="dica-more">Ler a dica <span aria-hidden="true">→</span></span></a></li>
+    <li><a class="dica" href="blog/higiene-do-sono.html"><span class="dica-tag">Sono</span><strong>7 hábitos simples para dormir melhor</strong><span class="dica-more">Ler a dica <span aria-hidden="true">→</span></span></a></li>
+    <li><a class="dica" href="blog/polissonografia-como-e-o-exame.html"><span class="dica-tag">Exames</span><strong>Polissonografia: como é o exame do sono</strong><span class="dica-more">Ler a dica <span aria-hidden="true">→</span></span></a></li>
+  </ul>
+</section>
+
+<!-- LADEPEC · PESQUISA -->
+<section class="lab" id="ladepec">
+  <div class="lab-head">
+    <p class="label">LADEPEC · Pesquisa</p>
+    <h2 class="title">Ciência feita <em>aqui</em>.</h2>
+    <p class="lab-lead">O Laboratório de Delineamento de Estudos, Pesquisa e Escrita Científica em Saúde reúne médicos e acadêmicos de medicina para aprender a pesquisar, escrever e publicar. Venha para o nosso café científico.</p>
+    <div class="lab-ctas">
+      <a class="btn btn-solid" id="labJoin" href="#" target="_blank" rel="noopener">Quero participar do café científico</a>
+      <a class="btn btn-text" id="labPubmed" href="#" target="_blank" rel="noopener">Ver no PubMed <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+  <div class="lab-body">
+    <div class="lab-block">
+      <h3 class="lab-h">Encontros</h3>
+      <div class="lab-cafe" id="labCafe" hidden></div>
+      <ul class="lab-events" id="labEvents"></ul>
+    </div>
+    <div class="lab-block">
+      <h3 class="lab-h">Publicações</h3>
+      <p class="lab-note">Alguns dos artigos científicos com participação da Dra. Joseane Tonussi.</p>
+      <ul class="lab-pubs" id="labPubs"></ul>
+    </div>
+  </div>
+</section>
+
+<!-- 09 · CONVÊNIOS E DÚVIDAS -->
+<section class="faq" id="duvidas">
+  <div class="faq-side">
+    <p class="label">Convênios e dúvidas</p>
+    <h2 class="title">Antes de <em>vir</em>.</h2>
+    <div class="convenios" id="convenios"></div>
+  </div>
+  <div class="faq-list" id="faqList"></div>
+</section>
+
+
+<!-- COMO CHEGAR -->
+<section class="chegar" id="como-chegar">
+  <figure class="ph arch chegar-img" data-src="assets/fotos/fachada.jpg" data-w="900" data-h="1100" data-alt="Fachada do Meu Instituto"></figure>
+  <div class="chegar-copy">
+    <p class="label">Como nos encontrar</p>
+    <h2 class="title">Como <em>chegar</em>.</h2>
+    <address class="chegar-end"><strong id="chEnd"></strong><span id="chCep"></span></address>
+    <p class="chegar-ref" id="chRef" hidden></p>
+    <dl class="chegar-info">
+      <div><dt>Horário</dt><dd id="chHora"></dd></div>
+      <div><dt>Telefone e WhatsApp</dt><dd id="chTel"></dd></div>
+    </dl>
+    <div class="chegar-btns">
+      <a class="btn btn-solid" id="chMaps" href="#" target="_blank" rel="noopener">Abrir no Google Maps</a>
+      <a class="btn btn-line" id="chWaze" href="#" target="_blank" rel="noopener">Abrir no Waze</a>
+    </div>
+  </div>
+</section>
+
+<!-- 10 · CONVITE FINAL -->
+<section class="final curved" id="agendar">
+  <p class="label label-light">Agende hoje</p>
+  <h2 class="final-title">Seu cuidado <em>começa</em> com um clique.</h2>
+  <a class="btn btn-gold btn-lg js-agendar magnetic" href="#" target="_blank" rel="noopener">Agendar pelo Doctoralia</a>
+  <a class="btn btn-text js-wa" href="#" target="_blank" rel="noopener">Ou chame no WhatsApp <span aria-hidden="true">→</span></a>
+</section>
+
+</main>
+
+<footer class="footer" id="contato">
+  <div class="footer-top">
+    <img class="footer-logo" src="assets/logos/meu-instituto-dourado.png" alt="Meu Instituto · Medicina especializada e saúde integrativa" width="900" height="522" loading="lazy">
+    <div class="footer-cols">
+      <div><h3>Endereço</h3><p id="fEnd"></p><a id="fMapa" class="link" href="#" target="_blank" rel="noopener">Abrir no mapa →</a></div>
+      <div><h3>Contato</h3><p><a id="fTel" class="link" href="#" target="_blank" rel="noopener"></a></p><p id="fHorario"></p></div>
+      <div><h3>Áreas</h3><ul id="fAreas"></ul></div>
+      <div><h3>Clínicas do Instituto</h3><p id="fMarcas"></p></div>
+    </div>
+  </div>
+  <p class="footer-legal"><span id="fResp"></span><br>© <span id="ano"></span> Meu Instituto · Cruzeiro do Sul, AC</p>
+</footer>
+
+<!-- DETALHE DO SERVIÇO -->
+<div class="detail" id="detail" data-lenis-prevent role="dialog" aria-modal="true" aria-labelledby="detailName" hidden>
+  <span class="detail-burst" aria-hidden="true"></span>
+  <div class="detail-bg"></div>
+  <button class="detail-close" id="detailClose" aria-label="Fechar">×</button>
+  <div class="detail-inner">
+    <div class="detail-media" id="detailMedia"></div>
+    <div class="detail-info">
+      <p class="label" id="detailArea"></p>
+      <h2 class="detail-name" id="detailName"></h2>
+      <p class="detail-desc" id="detailDesc"></p>
+      <ul class="detail-list" id="detailList"></ul>
+      <div class="detail-prof" id="detailProf"></div>
+      <p class="detail-brand" id="detailBrand"></p>
+      <div class="detail-ctas"><a class="btn btn-solid btn-lg" id="detailCta" href="#" target="_blank" rel="noopener">Agendar pelo Doctoralia</a>
+      <a class="btn btn-text" id="detailWa" href="#" target="_blank" rel="noopener">WhatsApp <span aria-hidden="true">→</span></a>
+      <button class="btn btn-line" id="detailOrc" type="button">Adicionar ao orçamento</button></div>
+    </div>
+  </div>
+  <div class="detail-nav">
+    <button id="detailPrev" aria-label="Serviço anterior">←</button>
+    <span id="detailCount"></span>
+    <button id="detailNext" aria-label="Próximo serviço">→</button>
+  </div>
+</div>
+
+<!-- imagem que acompanha o mouse na lista de áreas (computador) -->
+<div class="float-img" id="floatImg" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span class="cursor-dot"></span><span class="cursor-ring"><b>Ver</b></span></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.30/dist/lenis.min.js" defer></script>
+<script src="js/data.js?v=82" defer></script>
+<script src="js/main.js?v=72" defer></script>
+<script src="js/chat.js?v=2" defer></script>
+</body>
+</html>

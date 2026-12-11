@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meu Instituto · Modelos de paleta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#efede8;color:#1a1a1a;padding:48px 32px 80px}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:40px;font-weight:800;letter-spacing:-.02em}
+h1 em,.it{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:400}
+.lead{max-width:760px;margin:12px 0 40px;font-size:17px;line-height:1.55;color:#444}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.card{border-radius:22px;overflow:hidden;background:var(--bg);box-shadow:0 1px 0 rgba(0,0,0,.05),0 20px 40px -24px rgba(0,0,0,.25)}
+.head{display:flex;justify-content:space-between;align-items:baseline;padding:22px 26px 0;color:var(--ink)}
+.head b{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--main)}
+.head h2{font-size:26px;font-weight:700;letter-spacing:-.01em}
+.sw{display:flex;gap:8px;padding:14px 26px}
+.sw div{flex:1;height:54px;border-radius:12px;display:flex;align-items:flex-end;padding:6px 8px;font-size:10px;font-weight:700;letter-spacing:.04em;border:1px solid rgba(0,0,0,.06)}
+.hero{margin:6px 26px 0;border-radius:16px;padding:26px 26px 22px;background:linear-gradient(160deg,var(--soft),var(--bg) 70%);position:relative;overflow:hidden;color:var(--ink);border:1px solid rgba(0,0,0,.05)}
+.nav{display:flex;justify-content:space-between;align-items:center;font-size:11px;margin-bottom:26px}
+.logo{font-weight:800;letter-spacing:.02em;font-size:14px;color:#111}
+.logo span{display:inline-block;width:9px;height:9px;border-radius:50%;background:#111;margin-right:6px}
+.btn{background:var(--main);color:#fff;border-radius:99px;padding:7px 13px;font-weight:700;font-size:11px}
+.btn.o{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.hero h3{font-size:38px;line-height:1;font-weight:800;letter-spacing:-.03em}
+.hero h3 .l2{display:block;padding-left:48px}
+.hero h3 .it{color:var(--main);font-weight:400}
+.hero p{font-size:12px;color:var(--muted);margin:12px 0 16px;max-width:300px}
+.row{display:flex;gap:8px}
+.pulse{position:absolute;right:-10px;top:70px;width:260px;opacity:.9}
+.stats{display:flex;gap:22px;margin-top:20px;font-size:10px;color:var(--muted)}
+.stats strong{display:block;font-family:Fraunces,serif;font-style:italic;font-size:22px;font-weight:400;color:var(--ink)}
+.feed{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:16px 26px 26px}
+.post{aspect-ratio:4/5;border-radius:12px;padding:12px;display:flex;flex-direction:column;justify-content:space-between;font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.post big{font-size:17px;line-height:1.05;text-transform:none;letter-spacing:-.01em;font-weight:800}
+.post big i{font-family:Fraunces,serif;font-weight:400}
+.foot{margin-top:40px;font-size:14px;color:#555}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Meu Instituto · <em>quatro modelos</em> de cor</h1>
+<p class="lead">Conceito: <b>“pulso e respiro”</b>. A linha fina do eletro (Coração) vira uma onda calma (Sono, Spa), sempre sobre fundo claro. O preto da logo continua, mas só na logo e em detalhes. Cada modelo mostra o topo do site e 3 posts de feed.</p>
+<div class="grid" id="grid"></div>
+<p class="foot">Responda com A, B, C ou D (ou “a cor X do modelo A com a cor Y do B”).</p>
+</div>
+<script>
+const P=[
+ {id:'A',name:'Sálvia & Creme',main:'#4F7A6B',acc:'#C79F62',bg:'#F7F4EC',soft:'#DCE7E0',ink:'#141A17',muted:'#5c6a63'},
+ {id:'B',name:'Azul Sereno',main:'#3F75A3',acc:'#E9A37E',bg:'#F5F8FB',soft:'#DCE8F3',ink:'#0F1822',muted:'#56677a'},
+ {id:'C',name:'Areia & Terracota',main:'#B8694B',acc:'#5F8676',bg:'#F8F1E8',soft:'#F0DCCB',ink:'#1F1713',muted:'#6d5e55'},
+ {id:'D',name:'Lilás Névoa',main:'#7D6FB3',acc:'#6FB3A2',bg:'#F7F5FB',soft:'#E4DFF3',ink:'#17151F',muted:'#625d73'}
+];
+const sw=(c,l,t)=>`<div style="background:${c};color:${t}">${l}<br>${c}</div>`;
+document.getElementById('grid').innerHTML=P.map(p=>`
+<article class="card" style="--main:${p.main};--acc:${p.acc};--bg:${p.bg};--soft:${p.soft};--ink:${p.ink};--muted:${p.muted}">
+ <div class="head"><h2>${p.name}</h2><b>Modelo ${p.id}</b></div>
+ <div class="sw">${sw(p.main,'Principal','#fff')}${sw(p.acc,'Destaque','#fff')}${sw(p.bg,'Fundo',p.ink)}${sw(p.ink,'Quase-preto','#fff')}</div>
+ <div class="hero">
+  <div class="nav"><span class="logo"><span></span>MEU INSTITUTO</span><span class="btn">Agendar no WhatsApp</span></div>
+  <h3>Todo o seu<span class="l2">cuidado, <span class="it">num só</span></span>lugar.</h3>
+  <p>Coração, sono, imagem, laboratório, spa e pesquisa em Cruzeiro do Sul.</p>
+  <div class="row"><span class="btn">Agendar agora</span><span class="btn o">Ver clínicas</span></div>
+  <div class="stats"><div><strong>7</strong>clínicas</div><div><strong>1</strong>endereço</div><div><strong>4,9</strong>avaliação</div></div>
+  <svg class="pulse" viewBox="0 0 260 80" fill="none"><path d="M0 50 H70 l10-30 12 52 12-40 8 18 H150 C175 50 185 30 205 30 S235 60 260 45" stroke="${p.main}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="205" cy="30" r="4" fill="${p.acc}"/></svg>
+ </div>
+ <div class="feed">
+  <div class="post" style="background:${p.main};color:#fff"><span>Clínica do Coração</span><big>Holter e MAPA <i>sem</i> sair da cidade</big></div>
+  <div class="post" style="background:${p.soft};color:${p.ink}"><span>Sonhar</span><big>Dormir bem <i>é</i> tratamento</big></div>
+  <div class="post" style="background:${p.bg};color:${p.ink};border:1px solid rgba(0,0,0,.08)"><span style="color:${p.acc}">Biomontes</span><big>Resultado <i>rápido</i>, coleta tranquila</big></div>
+ </div>
+</article>`).join('');
+</script>
+</body>
+</html>
