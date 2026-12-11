@@ -178,19 +178,25 @@
   (function () {
     const L = window.LADEPEC; const ev = $('#labEvents'), pubs = $('#labPubs');
     if (!L || !ev || !pubs) return;
-    const join = $('#labJoin'); if (join) join.href = wa(`Olá! Vim pelo site do ${S.marca} e gostaria de participar dos encontros do LADEPEC.`);
+    const join = $('#labJoin'); if (join) join.href = wa(`Olá! Vim pelo site do ${S.marca} e gostaria de participar do café científico do LADEPEC.`);
     const pm = $('#labPubmed'); if (pm) { if (L.pubmed) pm.href = L.pubmed; else pm.hidden = true; }
     const hoje = new Date(); hoje.setHours(0, 0, 0, 0);
     const meses = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
     const futuros = (L.encontros || []).map(e => ({ ...e, d: new Date(e.data + 'T12:00:00') }))
       .filter(e => !isNaN(e.d) && e.d >= hoje).sort((a, b) => a.d - b.d);
+    const cafe = $('#labCafe');
+    if (cafe && L.cafe) {
+      cafe.innerHTML = `<span class="lab-cafe-ico" aria-hidden="true">☕</span><span class="lab-ev-txt"><strong>${esc(L.cafe.titulo)}</strong><b class="lab-cafe-when">${esc(L.cafe.quando)}</b><small>${esc(L.cafe.publico)}</small></span>`;
+      cafe.hidden = false;
+    }
+    ev.hidden = !futuros.length && !!(L.cafe);
     ev.innerHTML = futuros.length ? futuros.map(e => `<li class="lab-event">
         <span class="lab-date"><b>${e.d.getDate()}</b>${meses[e.d.getMonth()]}</span>
         <span class="lab-ev-txt"><strong>${esc(e.titulo)}</strong><small>${esc([e.formato, e.hora].filter(Boolean).join(' · '))}</small></span>
         ${e.link ? `<a class="btn btn-text" href="${esc(e.link)}" target="_blank" rel="noopener">Inscrever-se <span aria-hidden="true">→</span></a>` : ''}
       </li>`).join('')
       : `<li class="lab-empty">As datas dos próximos encontros serão divulgadas aqui. Quer ser avisado? Toque em <strong>Quero participar dos encontros</strong>.</li>`;
-    pubs.innerHTML = (L.publicacoes || []).map(p => `<li><a class="lab-pub" href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">
+    pubs.innerHTML = (L.publicacoes || []).map(p => `<li><a class="lab-pub" href="${esc(p.doi ? 'https://doi.org/' + p.doi : (p.link || '#'))}" target="_blank" rel="noopener">
         <span class="lab-pub-meta">${esc(p.ano)} · ${esc(p.revista)}</span>
         <strong>${esc(p.resumo)}</strong>
         <span class="lab-pub-orig" lang="en">${esc(p.titulo)}</span>

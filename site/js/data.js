@@ -94,7 +94,7 @@ window.AREAS = [
     texto: 'Spa e tratamentos injetáveis feitos por profissionais habilitados.' },
   { id: 'pesquisa', nome: 'Pesquisa', marca: 'LADEPEC · Laboratório de Delineamento de Estudos, Pesquisa e Escrita Científica em Saúde', artigo: 'o',
     frase: 'Ciência feita aqui, para gente daqui.',
-    texto: 'Pesquisa clínica, delineamento de estudos e escrita científica em saúde, com ética e acompanhamento próximo.' }
+    texto: 'Cafés científicos, delineamento de estudos, pesquisa e escrita científica em saúde, para médicos e acadêmicos de medicina.' }
 ];
 
 /* Serviços (lista enviada pela equipe). Textos ← CONFIRMAR com a equipe. */
@@ -167,9 +167,12 @@ window.ITENS = [
     desc: 'Tratamentos aplicados com prescrição e acompanhamento profissional.',
     destaques: ['Avaliação antes da aplicação', 'Profissional habilitado', 'Ambiente confortável'] },
 
-  { id: 'estudos-clinicos', area: 'pesquisa', nome: 'Estudos clínicos',
-    desc: 'Pesquisas que testam novos tratamentos com segurança e aprovação ética.',
-    destaques: ['Aprovação em comitê de ética', 'Acompanhamento médico', 'Você decide se participa'] }
+  { id: 'cafe-cientifico', area: 'pesquisa', nome: 'Café científico',
+    desc: 'Encontro aos sábados, às 8h, para médicos e acadêmicos de medicina conversarem sobre ciência e pesquisa.',
+    destaques: ['Todo sábado, às 8h', 'Médicos e acadêmicos de medicina', 'Troca de experiências em pesquisa'] },
+  { id: 'estudos-clinicos', area: 'pesquisa', nome: 'Pesquisa e publicações',
+    desc: 'Estudos em saúde de vários tipos, do delineamento à escrita e publicação do artigo.',
+    destaques: ['Delineamento do estudo', 'Escrita científica', 'Ética em pesquisa'] }
 ];
 
 /* Os números de áreas e serviços se atualizam sozinhos. */
@@ -181,9 +184,12 @@ window.SITE.numeros[1].valor = window.ITENS.filter(i => i.area !== 'pesquisa').l
    Encontros com data que já passou somem sozinhos do site.
    Exemplo:
    { data: '2027-02-15', hora: '19h', titulo: 'Como ler um artigo científico', formato: 'Online', link: '' },
-   PUBLICAÇÕES: artigos da Dra. Joseane encontrados no PubMed (conferidos em dez/2026). */
+   CAFÉ: o encontro fixo de todo sábado.
+   PUBLICAÇÕES: por enquanto, os artigos encontrados no PubMed (dez/2026). Acrescente os de outras revistas,
+   livros e congressos copiando uma linha (doi pode ficar vazio e usar link: 'https://...'). */
 window.LADEPEC = {
   pubmed: 'https://pubmed.ncbi.nlm.nih.gov/?term=Tonussi+Mendes+JE%5BAuthor%5D+OR+Mendes+JET%5BAuthor%5D&sort=date',
+  cafe: { titulo: 'Café científico', quando: 'Todo sábado, às 8h', publico: 'Para médicos e acadêmicos de medicina' },
   encontros: [],
   publicacoes: [
     { ano: 2024, revista: 'Epidemiologia (MDPI)', resumo: 'Como a COVID-19 se espalhou no Acre entre 2020 e 2022',

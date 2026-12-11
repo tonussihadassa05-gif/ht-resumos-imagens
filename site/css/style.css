@@ -638,3 +638,9 @@ body.menu-open .chat,body.is-loading .chat{display:none}
   .lab-head,.lab-body{grid-template-columns:1fr}
   .lab-lead{grid-column:1;grid-row:auto}
 }
+.lab-cafe{display:flex;align-items:center;gap:20px;padding:24px;border-radius:var(--radius-md);background:rgba(210,168,78,.12);border:1px solid rgba(210,168,78,.45);margin-bottom:12px}
+.lab-cafe[hidden],.lab-events[hidden]{display:none}
+.lab-cafe-ico{flex:none;display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--color-accent);font-size:28px}
+.lab-cafe .lab-ev-txt strong{font-family:var(--font-display);font-weight:500;font-size:clamp(26px,2.2vw,32px)}
+.lab-cafe-when{font-weight:700;font-size:17px;color:var(--color-accent)}
+.lab-events+.lab-events{margin-top:12px}
