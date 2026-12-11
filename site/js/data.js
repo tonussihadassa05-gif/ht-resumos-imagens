@@ -19,7 +19,7 @@ window.SITE = {
   doctoralia: 'https://www.doctoralia.com.br/pesquisa?q=Joseane%20Tonussi&loc=Cruzeiro%20do%20Sul',
   instagram: '',                        // ex.: 'meuinstituto' (sem @). Vazio = não aparece
   referencia: 'Próximo ao Caldeirão Cores e Tintas',
-  horario: 'Segunda a sexta',           // ← acrescentar as horas, ex.: 'Segunda a sexta · 7h às 18h'
+  horario: 'Segunda a sexta · 8h às 18h',
   responsavel: 'Dra. Joseane Tonussi, MD, PhD · CRM 1599 · RQE 681',
 
   // Números do Instituto. Troque pelos números reais (anos, atendimentos, nota no Google).
