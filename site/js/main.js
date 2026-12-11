@@ -174,6 +174,29 @@
   /* preenche todos os espaços de foto */
   $$('figure.ph[data-src]').forEach(fillPh);
 
+  /* ---------- LADEPEC: encontros e publicações ---------- */
+  (function () {
+    const L = window.LADEPEC; const ev = $('#labEvents'), pubs = $('#labPubs');
+    if (!L || !ev || !pubs) return;
+    const join = $('#labJoin'); if (join) join.href = wa(`Olá! Vim pelo site do ${S.marca} e gostaria de participar dos encontros do LADEPEC.`);
+    const pm = $('#labPubmed'); if (pm) { if (L.pubmed) pm.href = L.pubmed; else pm.hidden = true; }
+    const hoje = new Date(); hoje.setHours(0, 0, 0, 0);
+    const meses = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+    const futuros = (L.encontros || []).map(e => ({ ...e, d: new Date(e.data + 'T12:00:00') }))
+      .filter(e => !isNaN(e.d) && e.d >= hoje).sort((a, b) => a.d - b.d);
+    ev.innerHTML = futuros.length ? futuros.map(e => `<li class="lab-event">
+        <span class="lab-date"><b>${e.d.getDate()}</b>${meses[e.d.getMonth()]}</span>
+        <span class="lab-ev-txt"><strong>${esc(e.titulo)}</strong><small>${esc([e.formato, e.hora].filter(Boolean).join(' · '))}</small></span>
+        ${e.link ? `<a class="btn btn-text" href="${esc(e.link)}" target="_blank" rel="noopener">Inscrever-se <span aria-hidden="true">→</span></a>` : ''}
+      </li>`).join('')
+      : `<li class="lab-empty">As datas dos próximos encontros serão divulgadas aqui. Quer ser avisado? Toque em <strong>Quero participar dos encontros</strong>.</li>`;
+    pubs.innerHTML = (L.publicacoes || []).map(p => `<li><a class="lab-pub" href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">
+        <span class="lab-pub-meta">${esc(p.ano)} · ${esc(p.revista)}</span>
+        <strong>${esc(p.resumo)}</strong>
+        <span class="lab-pub-orig" lang="en">${esc(p.titulo)}</span>
+      </a></li>`).join('');
+  })();
+
   /* ---------- header / menu ---------- */
   const header = $('#header');
   let lastY = 0;
@@ -410,8 +433,9 @@
     gsap.from(el, { autoAlpha: 0, y: 18, duration: .9, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 92%' } });
   });
 
+
   /* linhas das listas entram em sequência */
-  ScrollTrigger.batch('.area, .travel-list li, .q, .how-steps li, .num, .orc-group, .chegar-info', {
+  ScrollTrigger.batch('.area, .travel-list li, .q, .how-steps li, .num, .orc-group, .chegar-info, .lab-pubs li, .lab-event', {
     start: 'top 92%', once: true,
     onEnter: b => gsap.from(b, { autoAlpha: 0, y: 40, duration: .9, ease: 'expo.out', stagger: .07 })
   });

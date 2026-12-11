@@ -175,3 +175,24 @@ window.ITENS = [
 /* Os números de áreas e serviços se atualizam sozinhos. */
 window.SITE.numeros[0].valor = window.AREAS.length;
 window.SITE.numeros[1].valor = window.ITENS.filter(i => i.area !== 'pesquisa').length;
+
+/* LADEPEC · encontros e publicações.
+   ENCONTROS: copie uma linha para cada encontro. data no formato ANO-MÊS-DIA.
+   Encontros com data que já passou somem sozinhos do site.
+   Exemplo:
+   { data: '2027-02-15', hora: '19h', titulo: 'Como ler um artigo científico', formato: 'Online', link: '' },
+   PUBLICAÇÕES: artigos da Dra. Joseane encontrados no PubMed (conferidos em dez/2026). */
+window.LADEPEC = {
+  pubmed: 'https://pubmed.ncbi.nlm.nih.gov/?term=Tonussi+Mendes+JE%5BAuthor%5D+OR+Mendes+JET%5BAuthor%5D&sort=date',
+  encontros: [],
+  publicacoes: [
+    { ano: 2024, revista: 'Epidemiologia (MDPI)', resumo: 'Como a COVID-19 se espalhou no Acre entre 2020 e 2022',
+      titulo: 'Analyzing the COVID-19 Transmission Dynamics in Acre, Brazil: An Ecological Study', doi: '10.3390/epidemiologia5020013' },
+    { ano: 2020, revista: 'Case Reports in Infectious Diseases', resumo: 'Doença de Chagas transmitida por alimento em um bebê de 11 meses, na Amazônia',
+      titulo: 'Oral Trypanosoma cruzi Transmission Resulting in Advanced Chagasic Cardiomyopathy in an 11-Month-Old Male', doi: '10.1155/2020/8828950' },
+    { ano: 2020, revista: 'Healthcare (MDPI)', resumo: 'O quanto estudantes da saúde aprendem numa aula de suporte básico de vida',
+      titulo: 'Learning Assessment from a Lecture about Fundamentals on Basic Life Support among Undergraduate Students of Health Sciences', doi: '10.3390/healthcare8040379' },
+    { ano: 2018, revista: 'Indian Pacing and Electrophysiology Journal', resumo: 'Revisão atualizada sobre um tipo de alteração no eletrocardiograma',
+      titulo: 'Left posterior fascicular block, state-of-the-art review: A 2018 update', doi: '10.1016/j.ipej.2018.10.001' }
+  ]
+};
