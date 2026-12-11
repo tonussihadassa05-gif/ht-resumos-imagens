@@ -559,3 +559,6 @@ html.lenis,html.lenis body{height:auto}
 .tele-steps p{font-size:15px;line-height:1.6;color:rgba(244,241,234,.75)}
 @media (max-width:1180px){.nav{display:none}.burger{display:block}}
 @media (max-width:900px){.tele{grid-template-columns:1fr;margin:0}}
+
+.cta-pair{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px}
+.final .btn-text,.how .btn-text,.tele .btn-text{color:var(--color-background)}

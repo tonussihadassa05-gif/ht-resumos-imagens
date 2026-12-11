@@ -101,7 +101,9 @@
   $('#orcSend').addEventListener('click', e => { if (!orcIds.size) e.preventDefault(); });
 
   /* ---------- textos fixos ---------- */
-  if (S.doctoralia) $$('.js-doc').forEach(a => { a.href = S.doctoralia; a.hidden = false; });
+  /* Agendamento: o Doctoralia é o caminho principal; sem link, cai no WhatsApp */
+  const agendarUrl = S.doctoralia || wa(`Olá! Vim pelo site do ${S.marca} e gostaria de agendar.`);
+  $$('.js-agendar').forEach(a => { a.href = agendarUrl; });
   $$('.js-wa').forEach(a => a.href = wa(`Olá! Vim pelo site do ${S.marca} e gostaria de agendar.`));
   $$('.js-wa-tele').forEach(a => a.href = wa(`Olá! Vim pelo site do ${S.marca} e gostaria de agendar uma teleconsulta. Sou da cidade de: `));
   $('#heroLabel').textContent = S.cidade;
@@ -224,8 +226,11 @@
     $('#detailProf').innerHTML = ps.map(p => `<div class="prof"><span class="label">Quem atende</span><strong>${esc(p.nome)}</strong><small>${esc(profLine(p))}</small></div>`).join('');
     fillPh($('#detailMedia figure'));
     const cta = $('#detailCta');
-    cta.href = wa(`Olá! Vim pelo site do ${S.marca} e gostaria de agendar: ${it.nome}.`);
-    cta.textContent = it.area === 'pesquisa' ? 'Quero participar' : 'Agendar pelo WhatsApp';
+    const waItem = wa(`Olá! Vim pelo site do ${S.marca} e gostaria de ${it.area === 'pesquisa' ? 'saber mais sobre' : 'agendar'}: ${it.nome}.`);
+    const viaDoc = it.area !== 'pesquisa' && S.doctoralia;
+    cta.href = viaDoc ? S.doctoralia : waItem;
+    cta.textContent = it.area === 'pesquisa' ? 'Quero participar' : viaDoc ? 'Agendar pelo Doctoralia' : 'Agendar pelo WhatsApp';
+    $('#detailWa').href = waItem; $('#detailWa').hidden = !viaDoc;
     orcSync && orcSync();
     $('#detailCount').textContent = `${cur + 1} / ${ITENS.length}`;
     document.title = `${it.nome} · ${S.marca}`;
