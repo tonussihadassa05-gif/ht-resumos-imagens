@@ -63,9 +63,7 @@ window.SITE = {
    Depois, nos serviços lá embaixo, escreva  prof: ['<id>']  no serviço que a pessoa faz. */
 window.EQUIPE = [
   { id: 'joseane', nome: 'Dra. Joseane Tonussi', funcao: 'Cardiologista · MD, PhD',
-    registro: 'CRM 1599 · RQE 681' },
-  { id: 'mona-lisa', nome: 'Dra. Mona Lisa', funcao: 'Médica · Pós-graduada em ultrassonografia',
-    registro: 'CRM 2937' }
+    registro: 'CRM 1599 · RQE 681' }
 ];
 
 /* Áreas de cuidado. marca = nome da clínica interna (aparece pequeno). */
@@ -144,7 +142,7 @@ window.ITENS = [
     desc: 'O exame do sopro: mede como está funcionando o seu pulmão.',
     destaques: ['Rápido e sem dor', 'Asma, bronquite e falta de ar', 'Check-up do pulmão'] },
 
-  { id: 'ultrassonografia', area: 'imagem', nome: 'Ultrassonografia', prof: ['mona-lisa'],
+  { id: 'ultrassonografia', area: 'imagem', nome: 'Ultrassonografia',
     desc: 'Exames de ultrassom para ver órgãos e estruturas do corpo.',
     destaques: ['Sem radiação', 'Preparo simples', 'Explicação clara'] },
 

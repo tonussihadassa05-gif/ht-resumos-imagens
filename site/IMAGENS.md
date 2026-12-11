@@ -35,7 +35,6 @@ Retrato vertical 900 × 1200, fundo neutro, roupa de trabalho, olhando para a c�
 | Arquivo | Pessoa |
 |---|---|
 | joseane.jpg | Dra. Joseane Tonussi |
-| mona-lisa.jpg | Mona Lisa (ultrassonografia) |
 
 Para colocar alguém novo: adicione a pessoa em `js/data.js` (lista EQUIPE),
 coloque a foto aqui com o mesmo nome do `id` e marque `prof: ['id']` nos serviços que ela faz.
