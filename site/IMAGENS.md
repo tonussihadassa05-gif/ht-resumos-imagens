@@ -1,5 +1,7 @@
 # Fotos do site — Meu Instituto
 
+**Situação (dez/2026):** todas as fotos abaixo já são fotos reais do Instituto. Para trocar alguma, salve a nova com o mesmo nome.
+
 Coloque cada foto na pasta `site/assets/fotos/` **com o nome exato** da lista.
 Ela aparece sozinha no lugar do quadro verde-claro. Não precisa mexer no código.
 
@@ -10,7 +12,7 @@ Nada de logos ou textos dentro das fotos.
 
 | Arquivo | Tamanho | O que mostrar |
 |---|---|---|
-| **fundo-instituto.jpg** (provisória, feita da foto pequena da recepção) | 2400 × 1500 (horizontal) | **A foto de fundo do topo do site.** O melhor ambiente do Instituto (recepção ou sala), bem iluminado. O lado direito da foto é o que mais aparece. |
+| **fundo-instituto.jpg** | 2400 × 1500 (horizontal) | **A foto de fundo do topo do site.** O melhor ambiente do Instituto (recepção ou sala), bem iluminado. O lado direito da foto é o que mais aparece. |
 | exame-holter.jpg | 1400 × 1100 | Paciente colocando Holter ou fazendo exame |
 | bem-estar.jpg | 700 × 700 | Spa / sala de bem-estar |
 | sono.jpg | 600 × 600 | Quarto do exame do sono |
@@ -18,7 +20,7 @@ Nada de logos ou textos dentro das fotos.
 | espaco-2.jpg | 800 × 1000 | Corredor ou sala (vertical) |
 | espaco-3.jpg | 800 × 800 | Detalhe: planta, quadro, poltrona |
 | espaco-4.jpg | 1000 × 700 | Sala de exames arrumada |
-| fachada.jpg | 900 × 1100 | Fachada na R. Alfredo Téles (provisória: foto pequena, trocar pela original) |
+| fachada.jpg | 900 × 1100 | Fachada na R. Alfredo Téles |
 | area-coracao.jpg | 900 × 1100 | Exame do coração (ECG, eco, teste de esforço) |
 | area-sono.jpg | 900 × 1100 | Exame do sono, EEG, espirometria |
 | area-imagem.jpg | 900 × 1100 | Ultrassom |
