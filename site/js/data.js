@@ -15,8 +15,8 @@ window.SITE = {
   endereco: 'R. Alfredo Téles, 182 · Centro',
   cep: 'Cruzeiro do Sul · AC · 69980-000',
   mapa: 'https://www.google.com/maps/search/?api=1&query=Meu+Instituto+R.+Alfredo+T%C3%A9les+182+Cruzeiro+do+Sul+AC',
-  // Link do Doctoralia. Por enquanto abre a busca com o nome da Dra.; troque pelo link direto do perfil quando tiver.
-  doctoralia: 'https://www.doctoralia.com.br/pesquisa?q=Joseane%20Tonussi&loc=Cruzeiro%20do%20Sul',
+  // Link do perfil no Doctoralia (agendamento principal do site)
+  doctoralia: 'https://sa.doct.to/3mzkf2vu',
   instagram: '',                        // ex.: 'meuinstituto' (sem @). Vazio = não aparece
   referencia: 'Próximo ao Caldeirão Cores e Tintas',
   horario: 'Segunda a sexta · 8h às 18h',
