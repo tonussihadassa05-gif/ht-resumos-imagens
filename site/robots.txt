@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /conceito/
+Disallow: /IMAGENS.md
+
+Sitemap: https://meuinstitutoczs.com.br/sitemap.xml
