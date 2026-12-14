@@ -7,5 +7,6 @@
 5. Encontros especiais do LADEPEC (além do café de sábado às 8h): data, hora, tema, online/presencial e link.
 6. Dra. Joseane revisar os 3 textos do blog sobre sono.
 7. Conferir os itens dos check-ups (coração e menopausa).
-8. Testar o endereço oficial https://meuinstitutoczs.com.br (ligado no Registro.br com 75.2.60.5).
-9. Instagram: respostas automáticas (adiado por ela).
+8. Instagram: respostas automáticas (adiado por ela).
+
+Feito: endereço oficial https://meuinstitutoczs.com.br abrindo (confirmado em 14/12/2026).
